@@ -1,99 +1,173 @@
-# WAMEEDH Programming Fundamentals — Level 1
+# Programming Fundamentals Level 1
 
-Welcome to the official repository for the **WAMEEDH Programming Fundamentals Workshop** — 60 structured problems across 6 levels, designed to take you from your first `if/else` statement to building real console programs in **Python 3**, **C11**, and **C++17**.
+A structured collection of 60 progressive programming problems designed to build problem-solving skills through practice. Every problem is solved in three languages: Python 3, C11, and C++17.
 
----
+## Objective
 
-## Quick Start
+The goal of this repository is to help you:
 
-1. **Set up your environment** → Read [getting-started/PREREQUISITES.md](getting-started/PREREQUISITES.md) (Linux, macOS, or Windows via WSL).
-2. **Pick one language and stick with it** — Python 3 is recommended for beginners; C or C++ for those learning systems programming.
-3. **Follow the levels in order** — each one introduces a new concept that the next depends on.
-4. **Attempt every problem independently first** — looking at the solution file before you try defeats the purpose.
-5. **Keep learning** → Follow the [Programming Roadmap](resources/PROGRAMMING_ROADMAP.md) for phase-by-phase guidance.
+- Learn to solve problems by breaking them into clear, logical steps.
+- Understand algorithms as a sequence of simple, ordered instructions.
+- Write readable, correctly named, well-organized code.
+- Translate the same logic between Python, C, and C++.
 
----
+The focus is on thinking, not on language syntax trivia. The same problem appears in all three languages so you can see how one idea is expressed differently.
 
-## Workshop Levels
+## Who This Is For
 
-| Level | Problems | Focus | Key Concepts |
-| :--- | :--- | :--- | :--- |
-| **Level 1** | [01–10](problems/) | Basic Logic & Conditionals | Variables, input/output, `if/else`, arithmetic & remainder `%` |
-| **Level 2** | [11–20](problems/) | Loops & Introduction to Functions | `while`, `for`, accumulators, functions (two-version approach) |
-| **Level 3** | [21–30](problems/) | Number Manipulation | Fibonacci, primes, GCD, number bases, function-based design |
-| **Level 4** | [31–40](problems/) | Arrays & Collections | Min/max, search, bubble sort, merge, rotate |
-| **Level 5** | [41–50](problems/) | String Manipulation | Reverse, palindrome, character analysis, substring search |
-| **Level 6** | [51–60](problems/) | Integrated Console Programs | Menu-driven apps, state management, multi-function architecture |
+This repository is for complete beginners starting their programming journey.
 
-> **Level 2 note:** Each problem (11–20) has two solution versions — `no-functions/` and `with-functions/`. Solve both — the comparison teaches you exactly what functions buy you.
+You should already know:
 
----
+- What a program is.
+- Variables and basic data types.
+- Input and output.
+- Arithmetic operators.
+- Comparisons.
+- `if` / `else` statements.
 
-## Final Projects
+You do not need to know loops or functions yet; they are introduced progressively. You also do not need object-oriented programming, advanced algorithms, databases, web development, or file handling. All problems are solved with procedural code.
 
-After completing all 6 levels, tackle these capstone projects from the brief alone — no solutions are provided:
+## What You Will Learn
 
-| Project | Extends | Key Skills |
-| :--- | :--- | :--- |
-| [Rock-Paper-Scissors](projects/rock-paper-scissors/README.md) | Problem 54 | Game loop, score tracking, random AI, input validation |
-| [ATM Simulation](projects/atm-simulation/README.md) | Problem 51 | Menu-driven state machine, deposit/withdrawal validation, running balance |
+- Apply conditionals to real decision-making problems.
+- Use loops to repeat work and iterate over digits and numbers.
+- Break programs into small, reusable functions.
+- Manipulate numbers: digits, bases, divisibility, and sequences.
+- Work with arrays and collections: searching, sorting, and transforming.
+- Manipulate strings: counting, reversing, searching, and analyzing.
+- Combine earlier skills into larger integrated programs.
+- Read a problem, design a solution, implement it, and test it.
+- Express the same algorithm in Python, C, and C++.
 
----
+## The Six Levels
 
-## Documentation
+| Level | Problems | Focus | Link |
+| --- | --- | --- | --- |
+| Level 1 | 01-10 | Basic Logic and Conditionals | [Even or Odd](problems/problem-01/problem.md) |
+| Level 2 | 11-20 | Loops and Introduction to Functions | [Print Numbers from 1 to N](problems/problem-11/problem.md) |
+| Level 3 | 21-30 | Number Manipulation | [Fibonacci Sequence](problems/problem-21/problem.md) |
+| Level 4 | 31-40 | Arrays and Collections | [Find Minimum and Maximum](problems/problem-31/problem.md) |
+| Level 5 | 41-50 | String Manipulation | [String Length](problems/problem-41/problem.md) |
+| Level 6 | 51-60 | Integrated Programming Challenges | [ATM Simulation](problems/problem-51/problem.md) |
 
-| Guide | Description |
-| :--- | :--- |
-| [docs/learning-guide.md](docs/learning-guide.md) | How to progress through problems, why independent solving matters |
-| [docs/how-to-solve-a-problem.md](docs/how-to-solve-a-problem.md) | 10-step problem-solving workflow (read → plan → pseudocode → implement → test) |
-| [docs/running-your-code.md](docs/running-your-code.md) | Compile & run commands for Python, C11, and C++17 |
-| [docs/coding-guidelines.md](docs/coding-guidelines.md) | Style rules: naming, indentation, comments |
-| [docs/functions-guide.md](docs/functions-guide.md) | What functions are, why they matter, and how to design them |
-| [docs/strings-guide.md](docs/strings-guide.md) | String fundamentals across Python, C, and C++ |
-
----
-
-## Roadmap & Resources
-
-- **[Programming Roadmap](resources/PROGRAMMING_ROADMAP.md)** — 7-phase path from setup to Level 6 and beyond, with milestone checks and next-track suggestions (OOP, algorithms, systems, web).
-- **[Troubleshooting & FAQ](resources/TROUBLESHOOTING_FAQ.md)** — Quick fixes for common Python, GCC, G++, and logic errors.
-- **[Recommended Resources](resources/RECOMMENDED_RESOURCES.md)** — Curated free platforms (CS50x, Exercism, Codewars), books (Think Python, Beej's C, learncpp.com), and tools (Python Tutor, Godbolt).
-
----
-
-## Repository Structure
+## Repository Navigation
 
 ```text
 programming-fundamentals-level-1/
-├── getting-started/           # Prerequisites & setup (Linux, macOS, WSL)
-│   └── PREREQUISITES.md
-├── docs/                      # In-depth guides: solving, running, style, functions, strings
-├── problems/                  # 60 problems (problem-01 to problem-60)
-│   └── problem-XX/
-│       ├── problem.md         # Task description — no solutions here
-│       └── solutions/
-│           ├── python/        # solution.py
-│           ├── c/             # solution.c
-│           └── cpp/           # solution.cpp
-├── projects/                  # Capstone projects (brief only — no solutions)
-│   ├── rock-paper-scissors/
-│   └── atm-simulation/
-├── resources/                 # Roadmap, FAQ, and curated learning links
-├── validate_repo.py           # Repository structure validator
-├── CONTRIBUTING.md            # How to add or improve problems and solutions
-└── LICENSE
+├── README.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── validate_repo.py
+├── docs/
+│   ├── learning-guide.md
+│   ├── how-to-solve-a-problem.md
+│   ├── running-your-code.md
+│   ├── coding-guidelines.md
+│   ├── functions-guide.md
+│   └── strings-guide.md
+├── problems/
+│   ├── problem-01/
+│   │   ├── problem.md
+│   │   └── solutions/
+│   │       ├── python/
+│   │       ├── c/
+│   │       └── cpp/
+│   ├── problem-11/
+│   │   ├── problem.md
+│   │   └── solutions/
+│   │       ├── no-functions/
+│   │       │   ├── python/
+│   │       │   ├── c/
+│   │       │   └── cpp/
+│   │       └── with-functions/
+│   │           ├── python/
+│   │           ├── c/
+│   │           └── cpp/
+│   └── ... (through problem-60)
+└── projects/
+    ├── rock-paper-scissors/
+    └── atm-simulation/
 ```
 
----
+Naming conventions:
+
+- Problem directories are named `problem-XX` with a two-digit number (for example, `problem-01`).
+- The problem statement is always in `problem.md` and contains no solution code.
+- Solutions live under `solutions/`, split into `python/`, `c/`, and `cpp/` folders.
+- In Level 2 (problems 11-20), solutions are further split into `no-functions/` and `with-functions/` so you can compare both approaches.
+
+## Running Your Code
+
+Commands assume Linux. Run them from the directory containing your source file. Detailed instructions are in [docs/running-your-code.md](docs/running-your-code.md).
+
+Python 3:
+
+```bash
+python3 solution.py
+```
+
+C11:
+
+```bash
+gcc -std=c11 -Wall -Wextra -pedantic solution.c -o solution
+./solution
+```
+
+C++17:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -pedantic solution.cpp -o solution
+./solution
+```
+
+## How to Approach Each Problem
+
+Follow the workflow in [docs/how-to-solve-a-problem.md](docs/how-to-solve-a-problem.md):
+
+1. Read the problem statement and identify the inputs and expected output.
+2. Work through at least one example by hand.
+3. Write the algorithm in plain steps or pseudocode.
+4. Implement the solution in your chosen language.
+5. Test with normal, boundary, and invalid inputs.
+6. Review your code for readability and compare it with the other language versions.
+
+## Function Progression
+
+Functions are introduced gradually. See [docs/functions-guide.md](docs/functions-guide.md) for details.
+
+| Problems | Approach |
+| --- | --- |
+| 01-10 | No user-defined functions; all logic in the main program. |
+| 11-20 | Both approaches provided: `no-functions/` and `with-functions/`. |
+| 21-60 | Function-based solutions; logic is split into small functions. |
+
+## Guides
+
+- [Learning Guide](docs/learning-guide.md)
+- [How to Solve a Problem](docs/how-to-solve-a-problem.md)
+- [Running Your Code](docs/running-your-code.md)
+- [Coding Guidelines](docs/coding-guidelines.md)
+- [Functions Guide](docs/functions-guide.md)
+- [Strings Guide](docs/strings-guide.md)
+
+## Final Projects
+
+After completing the levels, try the two projects. Their briefs contain no solutions.
+
+- [Rock-Paper-Scissors](projects/rock-paper-scissors/README.md) extends problem 54 (Rock-Paper-Scissors).
+- [ATM Simulation](projects/atm-simulation/README.md) extends problem 51 (ATM Simulation).
+
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding or improving a solution, problem statement, or guide.
 
 ## Progress Checklist
 
-Use this to track your progress. Check off each problem after your solution passes all test cases described in `problem.md`.
-
-### Level 1 — Basic Logic & Conditionals
+### Level 1 - Basic Logic and Conditionals
 
 - [ ] 01 — [Even or Odd](problems/problem-01/problem.md)
-- [ ] 02 — [Positive, Negative, or Zero](problems/problem-02/problem.md)
+- [ ] 02 — [Positive Negative or Zero](problems/problem-02/problem.md)
 - [ ] 03 — [Largest of Three Numbers](problems/problem-03/problem.md)
 - [ ] 04 — [Leap Year Checker](problems/problem-04/problem.md)
 - [ ] 05 — [Grade Calculator](problems/problem-05/problem.md)
@@ -103,7 +177,7 @@ Use this to track your progress. Check off each problem after your solution pass
 - [ ] 09 — [Electricity Bill Calculator](problems/problem-09/problem.md)
 - [ ] 10 — [Discount Calculator](problems/problem-10/problem.md)
 
-### Level 2 — Loops & Introduction to Functions
+### Level 2 - Loops and Introduction to Functions
 
 - [ ] 11 — [Print Numbers from 1 to N](problems/problem-11/problem.md)
 - [ ] 12 — [Sum from 1 to N](problems/problem-12/problem.md)
@@ -116,7 +190,7 @@ Use this to track your progress. Check off each problem after your solution pass
 - [ ] 19 — [Prime Number Checker](problems/problem-19/problem.md)
 - [ ] 20 — [Greatest Common Divisor](problems/problem-20/problem.md)
 
-### Level 3 — Number Manipulation
+### Level 3 - Number Manipulation
 
 - [ ] 21 — [Fibonacci Sequence](problems/problem-21/problem.md)
 - [ ] 22 — [Armstrong Number](problems/problem-22/problem.md)
@@ -129,7 +203,7 @@ Use this to track your progress. Check off each problem after your solution pass
 - [ ] 29 — [Digit Frequency](problems/problem-29/problem.md)
 - [ ] 30 — [Number Guessing Game](problems/problem-30/problem.md)
 
-### Level 4 — Arrays & Collections
+### Level 4 - Arrays and Collections
 
 - [ ] 31 — [Find Minimum and Maximum](problems/problem-31/problem.md)
 - [ ] 32 — [Sum and Average of Elements](problems/problem-32/problem.md)
@@ -142,7 +216,7 @@ Use this to track your progress. Check off each problem after your solution pass
 - [ ] 39 — [Merge Two Arrays](problems/problem-39/problem.md)
 - [ ] 40 — [Rotate an Array](problems/problem-40/problem.md)
 
-### Level 5 — String Manipulation
+### Level 5 - String Manipulation
 
 - [ ] 41 — [String Length](problems/problem-41/problem.md)
 - [ ] 42 — [Count Vowels and Consonants](problems/problem-42/problem.md)
@@ -155,7 +229,7 @@ Use this to track your progress. Check off each problem after your solution pass
 - [ ] 49 — [Word Counter and Analyzer](problems/problem-49/problem.md)
 - [ ] 50 — [Simple Text Analyzer](problems/problem-50/problem.md)
 
-### Level 6 — Integrated Programming Challenges
+### Level 6 - Integrated Programming Challenges
 
 - [ ] 51 — [ATM Simulation](problems/problem-51/problem.md)
 - [ ] 52 — [Simple Banking System](problems/problem-52/problem.md)
@@ -167,10 +241,3 @@ Use this to track your progress. Check off each problem after your solution pass
 - [ ] 58 — [Quiz Application](problems/problem-58/problem.md)
 - [ ] 59 — [Contact Book](problems/problem-59/problem.md)
 - [ ] 60 — [Mini Management System](problems/problem-60/problem.md)
-
----
-
-## Contributing & License
-
-Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for the structure rules and style guidelines.
-Licensed under the terms in [LICENSE](LICENSE).
