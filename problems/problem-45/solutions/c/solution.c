@@ -36,11 +36,22 @@ int count_words(const char text[])
 int main(void)
 {
     char line[512];
+    int word_count;
 
+    printf("Enter a line of text: ");
+    fflush(stdout);
     fgets(line, sizeof(line), stdin);
-    line[strcspn(line, "\n")] = '\0';
+    line[strcspn(line, "\r\n")] = '\0';
 
-    printf("%d\n", count_words(line));
+    word_count = count_words(line);
+    if (word_count == 1)
+    {
+        printf("The string has 1 word.\n");
+    }
+    else
+    {
+        printf("The string has %d words.\n", word_count);
+    }
 
     return 0;
 }

@@ -6,17 +6,16 @@ Read one line of text and count its words. A word is a run of non-whitespace cha
 
 ## Requirements
 
-- Print the number of words in the input line.
-- The input is one line of text.
-- The output is a single whole number on one line.
+- Prompt with exactly `Enter a line of text: `, then read one line of text.
+- Print exactly `The string has N words.`, where N is the number of words; for a single word print exactly `The string has 1 word.`.
 - Count a word as a maximal run of non-whitespace characters, treating one or more spaces as the separator between words.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-hello world
-2
+Enter a line of text: hello world
+The string has 2 words.
 ```
 
 ## Additional Examples
@@ -25,11 +24,11 @@ Here `·` marks a space and `(empty line)` marks a line with no characters.
 
 | Input | Expected Output | Description |
 |---|---|---|
-| one··two···three | 3 | Normal case |
-| ··· | 0 | Edge case |
-| (empty line) | 0 | Boundary case |
-| a | 1 | Boundary case |
-| ··hi·· | 1 | Normal case |
+| one··two···three | Enter a line of text: one··two···three<br>The string has 3 words. | Normal case |
+| ··· | Enter a line of text: ···<br>The string has 0 words. | Edge case |
+| (empty line) | Enter a line of text: <br>The string has 0 words. | Boundary case |
+| a | Enter a line of text: a<br>The string has 1 word. | Boundary case |
+| ··hi·· | Enter a line of text: ··hi··<br>The string has 1 word. | Normal case |
 
 ## Constraints
 

@@ -6,28 +6,27 @@ Write a program that converts a binary number to its decimal value. A binary num
 
 ## Requirements
 
-- Print the decimal value of the binary input on one line.
-- Read one line from input and examine its characters; the line contains no spaces.
-- Check every character first: if any character is not 0 or 1, print `Invalid binary number` instead of a number.
-- Output only the decimal value or that exact error message, with no extra text.
+- Prompt with `Enter a binary number: ` and read one line containing the binary digits; the line contains no spaces.
+- Print `The decimal value is D.`, where D is the decimal value of the binary input.
+- Check every character first: if any character is not 0 or 1, print `Invalid input.` instead of a number.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-1011
-11
+Enter a binary number: 1011
+The decimal value is 11.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 11111111 | 255 | Normal case |
-| 10101 | 21 | Normal case |
-| 0 | 0 | Boundary case (zero) |
-| 0010 | 2 | Edge case (leading zeros) |
-| 102 | Invalid binary number | Edge case (invalid digit) |
+| 11111111 | Enter a binary number: 11111111<br>The decimal value is 255. | Normal case |
+| 10101 | Enter a binary number: 10101<br>The decimal value is 21. | Normal case |
+| 0 | Enter a binary number: 0<br>The decimal value is 0. | Boundary case (zero) |
+| 0010 | Enter a binary number: 0010<br>The decimal value is 2. | Edge case (leading zeros) |
+| 102 | Enter a binary number: 102<br>Invalid input. | Edge case (invalid digit) |
 
 ## Constraints
 

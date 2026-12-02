@@ -6,28 +6,27 @@ An Armstrong number is an n-digit number that equals the sum of each of its digi
 
 ## Requirements
 
-- Print `Armstrong` if the number equals that sum of its digits; otherwise print `Not an Armstrong number`.
-- Read one non-negative integer from input.
-- Output only one of those two exact messages, with no extra text.
+- Prompt with `Enter a number: ` and read one non-negative integer.
+- Print `The number is an Armstrong number.` if the number equals the sum of its digits raised to that count; otherwise print `The number is not an Armstrong number.`
 - Count the digits first, then use that count as the power; treat 0 as a one-digit number.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-153
-Armstrong
+Enter a number: 153
+The number is an Armstrong number.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 370 | Armstrong | Normal case |
-| 123 | Not an Armstrong number | Normal case |
-| 9 | Armstrong | Boundary case (single digit) |
-| 0 | Armstrong | Edge case (zero) |
-| 1000000 | Not an Armstrong number | Boundary case (largest input) |
+| 370 | Enter a number: 370<br>The number is an Armstrong number. | Normal case |
+| 123 | Enter a number: 123<br>The number is not an Armstrong number. | Normal case |
+| 9 | Enter a number: 9<br>The number is an Armstrong number. | Boundary case (single digit) |
+| 0 | Enter a number: 0<br>The number is an Armstrong number. | Edge case (zero) |
+| 1000000 | Enter a number: 1000000<br>The number is not an Armstrong number. | Boundary case (largest input) |
 
 ## Constraints
 

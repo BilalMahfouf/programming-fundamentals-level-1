@@ -12,6 +12,7 @@ Build a task manager that keeps a list of tasks, each with a title and a complet
 - Validate user input.
 - Input is a sequence of menu choices, task titles, and task numbers typed at the prompts.
 - Output is the exact menu, prompts, and messages shown in this problem.
+- Prompt with `Enter choice: ` for every menu selection, `Enter task title: ` for each new task, and `Enter task number: ` before marking or deleting a task.
 - View displays `[ ] title` for an incomplete task and `[x] title` for a complete task, or `No tasks.` when the list is empty.
 - Mark and delete print `Invalid task number.` when the entered number is not a valid numbered task.
 
@@ -94,10 +95,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `2`, `5` | `No tasks.`<br>`Goodbye!` | Edge case |
-| `3`, `1`, `5` | `Enter task number: `<br>`Invalid task number.`<br>`Goodbye!` | Edge case |
-| `1`, `Study`, `4`, `9`, `2`, `5` | `Task added.`<br>`Enter task number: `<br>`Invalid task number.`<br>`[ ] Study`<br>`Goodbye!` | Boundary case |
-| `1`, `Study`, `3`, `1`, `3`, `1`, `2`, `5` | `Task added.`<br>`Task completed.`<br>`Task completed.`<br>`[x] Study`<br>`Goodbye!` | Normal case |
+| `2`, `5` | --- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 2<br>No tasks.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Edge case |
+| `3`, `1`, `5` | --- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 3<br>Enter task number: 1<br>Invalid task number.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Edge case |
+| `1`, `Study`, `4`, `9`, `2`, `5` | --- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 1<br>Enter task title: Study<br>Task added.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 4<br>Enter task number: 9<br>Invalid task number.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 2<br>[ ] Study<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Boundary case |
+| `1`, `Study`, `3`, `1`, `3`, `1`, `2`, `5` | --- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 1<br>Enter task title: Study<br>Task added.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 3<br>Enter task number: 1<br>Task completed.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 3<br>Enter task number: 1<br>Task completed.<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 2<br>[x] Study<br>--- Task Menu ---<br>1. Add Task<br>2. View Tasks<br>3. Mark Task Complete<br>4. Delete Task<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Normal case |
 
 ## Constraints
 

@@ -6,11 +6,13 @@ int main(void)
 {
     long long value;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }
 
-    printf("%d\n", count_digits(value));
+    printf("The number has %d digits.\n", count_digits(value));
     return 0;
 }
 

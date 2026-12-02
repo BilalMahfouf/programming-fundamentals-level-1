@@ -1,7 +1,7 @@
 def read_values(count):
     values = []
-    for _ in range(count):
-        values.append(int(input()))
+    for index in range(count):
+        values.append(int(input(f"Enter value {index + 1}: ")))
     return values
 
 
@@ -16,7 +16,7 @@ def calculate_average(total, count):
     return total / count
 
 
-count = int(input())
+count = int(input("Enter the count: "))
 values = read_values(count)
 total = calculate_sum(values)
 print("Sum:", total)

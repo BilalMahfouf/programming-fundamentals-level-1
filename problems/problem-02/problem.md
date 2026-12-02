@@ -6,27 +6,27 @@ Read one whole number. Decide whether it is positive, negative, or zero. Print P
 
 ## Requirements
 
-- Print exactly `Positive`, `Negative`, or `Zero`.
+- Prompt with `Enter a number: ` before reading the whole number.
+- Print exactly `The number is positive.`, `The number is negative.`, or `The number is zero.`.
 - The input is a single whole number on one line.
-- The output is a single word on one line.
-- Print nothing except that word.
+- The output is a single descriptive sentence on one line, printed right after the prompt.
 
 ## Example Execution
 
 ```text
--5
-Negative
+Enter a number: -5
+The number is negative.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 8 | Positive | Normal case |
-| 0 | Zero | Boundary case |
-| -12 | Negative | Normal case |
-| 1000000000 | Positive | Boundary case |
-| -1000000000 | Negative | Edge case |
+| 8 | Enter a number: 8<br>The number is positive. | Normal case |
+| 0 | Enter a number: 0<br>The number is zero. | Boundary case |
+| -12 | Enter a number: -12<br>The number is negative. | Normal case |
+| 1000000000 | Enter a number: 1000000000<br>The number is positive. | Boundary case |
+| -1000000000 | Enter a number: -1000000000<br>The number is negative. | Edge case |
 
 ## Constraints
 

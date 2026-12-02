@@ -7,7 +7,7 @@ int read_positive(const std::string &message);
 int main()
 {
     int value = read_positive("Enter a positive integer: ");
-    std::cout << value << '\n';
+    std::cout << "The positive integer is " << value << ".\n";
 
     return 0;
 }

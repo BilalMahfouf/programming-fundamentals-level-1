@@ -6,28 +6,27 @@ A perfect number equals the sum of its proper divisors. Proper divisors are the 
 
 ## Requirements
 
-- Print `Perfect` if the number equals the sum of its proper divisors; otherwise print `Not a perfect number`.
-- Read one positive integer from input.
-- Output only the exact message, with no extra text.
+- Prompt with `Enter a number: ` and read one positive integer.
+- Print `The number is perfect.` if the number equals the sum of its proper divisors; otherwise print `The number is not perfect.`
 - Do not count the number itself as a divisor; the number 1 has no proper divisors.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-6
-Perfect
+Enter a number: 6
+The number is perfect.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 28 | Perfect | Normal case |
-| 12 | Not a perfect number | Normal case |
-| 1 | Not a perfect number | Boundary case (smallest input) |
-| 496 | Perfect | Normal case |
-| 100000 | Not a perfect number | Boundary case (largest input) |
+| 28 | Enter a number: 28<br>The number is perfect. | Normal case |
+| 12 | Enter a number: 12<br>The number is not perfect. | Normal case |
+| 1 | Enter a number: 1<br>The number is not perfect. | Boundary case (smallest input) |
+| 496 | Enter a number: 496<br>The number is perfect. | Normal case |
+| 100000 | Enter a number: 100000<br>The number is not perfect. | Boundary case (largest input) |
 
 ## Constraints
 

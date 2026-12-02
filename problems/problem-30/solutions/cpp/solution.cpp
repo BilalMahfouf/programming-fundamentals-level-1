@@ -17,6 +17,7 @@ int main()
     while (std::getline(std::cin, line))
     {
         int guess = 0;
+        std::cout << "Enter your guess: ";
         attempts++;
 
         if (!parse_guess(line, guess))

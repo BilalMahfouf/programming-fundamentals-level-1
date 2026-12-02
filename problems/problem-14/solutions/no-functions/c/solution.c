@@ -6,6 +6,8 @@ int main(void)
     int number;
     long long result = 1;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &limit) != 1) {
         return 1;
     }
@@ -14,6 +16,6 @@ int main(void)
         result *= number;
     }
 
-    printf("%lld\n", result);
+    printf("The factorial is %lld.\n", result);
     return 0;
 }

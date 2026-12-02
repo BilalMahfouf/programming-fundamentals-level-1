@@ -15,8 +15,8 @@ def binary_to_decimal(text):
     return value
 
 
-line = input().rstrip("\r\n")
+line = input("Enter a binary number: ").rstrip("\r\n")
 if is_valid_binary(line):
-    print(binary_to_decimal(line))
+    print(f"The decimal value is {binary_to_decimal(line)}.")
 else:
-    print("Invalid binary number")
+    print("Invalid input.")

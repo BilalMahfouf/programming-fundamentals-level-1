@@ -8,8 +8,8 @@ def sum_proper_divisors(number):
     return total
 
 
-number = int(input())
+number = int(input("Enter a number: "))
 if sum_proper_divisors(number) == number:
-    print("Perfect")
+    print("The number is perfect.")
 else:
-    print("Not a perfect number")
+    print("The number is not perfect.")

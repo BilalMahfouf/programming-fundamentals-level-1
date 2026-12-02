@@ -6,17 +6,16 @@ Read one line of text and report how many characters it contains. Every characte
 
 ## Requirements
 
-- Print the number of characters in the input line, not counting the trailing newline.
-- The input is one line of text.
-- The output is a single whole number on one line.
-- Count every character in the line, including spaces and punctuation.
+- Prompt with exactly `Enter a line of text: `, then read one line of text.
+- Print exactly `The string length is N.`, where N is the number of characters in the line.
+- Every character counts, including spaces, digits, and punctuation; the trailing newline does not count.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-hello
-5
+Enter a line of text: hello
+The string length is 5.
 ```
 
 ## Additional Examples
@@ -25,11 +24,11 @@ Here `(empty line)` marks a line with no characters.
 
 | Input | Expected Output | Description |
 |---|---|---|
-| abc | 3 | Normal case |
-| a b c | 5 | Normal case |
-| Hello, World! | 13 | Edge case |
-| (empty line) | 0 | Boundary case |
-| 12345 | 5 | Normal case |
+| abc | Enter a line of text: abc<br>The string length is 3. | Normal case |
+| a b c | Enter a line of text: a b c<br>The string length is 5. | Normal case |
+| Hello, World! | Enter a line of text: Hello, World!<br>The string length is 13. | Edge case |
+| (empty line) | Enter a line of text: <br>The string length is 0. | Boundary case |
+| 12345 | Enter a line of text: 12345<br>The string length is 5. | Normal case |
 
 ## Constraints
 

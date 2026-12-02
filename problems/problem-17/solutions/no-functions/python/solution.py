@@ -1,4 +1,4 @@
-number = int(input())
+number = int(input("Enter a number: "))
 
 is_negative = False
 if number < 0:
@@ -14,4 +14,4 @@ while number > 0:
 if is_negative:
     reversed_number = -reversed_number
 
-print(reversed_number)
+print(f"The reversed number is {reversed_number}.")

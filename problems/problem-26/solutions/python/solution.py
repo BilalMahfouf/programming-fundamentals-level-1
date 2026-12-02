@@ -14,5 +14,5 @@ def decimal_to_binary(number):
     return binary
 
 
-number = int(input())
-print(decimal_to_binary(number))
+number = int(input("Enter a number: "))
+print(f"The binary representation is {decimal_to_binary(number)}.")

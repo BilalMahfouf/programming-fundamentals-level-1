@@ -12,6 +12,7 @@ Build an inventory program that keeps a list of item names and their quantities.
 - Validate user input.
 - Input is a sequence of menu choices, item names, and quantities typed at the prompts.
 - Output is the exact menu, prompts, and messages shown in this problem.
+- Prompt with `Enter choice: ` for every menu selection, `Enter item name: ` for each item name, and `Enter quantity: ` for each quantity.
 - Print `Invalid quantity.` when the quantity is not a whole number or is less than 0.
 - Print `Item not found.` when removing a name that is not in the inventory, and `Inventory is empty.` when listing an empty inventory.
 
@@ -72,10 +73,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `3`, `4` | `Inventory is empty.`<br>`Goodbye!` | Edge case |
-| `2`, `Pear`, `4` | `Enter item name: `<br>`Item not found.`<br>`Goodbye!` | Edge case |
-| `1`, `Pear`, `-1`, `3`, `4` | `Invalid quantity.`<br>`Inventory is empty.`<br>`Goodbye!` | Boundary case |
-| `1`, `Pear`, `0`, `3`, `4` | `Item added.`<br>`Pear - 0`<br>`Goodbye!` | Boundary case |
+| `3`, `4` | --- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 3<br>Inventory is empty.<br>--- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `2`, `Pear`, `4` | --- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 2<br>Enter item name: Pear<br>Item not found.<br>--- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `1`, `Pear`, `-1`, `3`, `4` | --- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 1<br>Enter item name: Pear<br>Enter quantity: -1<br>Invalid quantity.<br>--- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 3<br>Inventory is empty.<br>--- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Boundary case |
+| `1`, `Pear`, `0`, `3`, `4` | --- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 1<br>Enter item name: Pear<br>Enter quantity: 0<br>Item added.<br>--- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 3<br>Pear - 0<br>--- Inventory Menu ---<br>1. Add Item<br>2. Remove Item<br>3. List Items<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Boundary case |
 
 ## Constraints
 

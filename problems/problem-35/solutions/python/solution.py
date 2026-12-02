@@ -1,7 +1,7 @@
 def read_values(count):
     values = []
-    for _ in range(count):
-        values.append(int(input()))
+    for index in range(count):
+        values.append(int(input(f"Enter value {index + 1}: ")))
     return values
 
 
@@ -12,11 +12,11 @@ def linear_search(values, target):
     return -1
 
 
-count = int(input())
+count = int(input("Enter the count: "))
 values = read_values(count)
-target = int(input())
+target = int(input("Enter the value to search for: "))
 found_index = linear_search(values, target)
 if found_index == -1:
-    print("Not found")
+    print("Not found.")
 else:
-    print(found_index)
+    print(f"Found at index {found_index}.")

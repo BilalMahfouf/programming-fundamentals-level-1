@@ -6,28 +6,28 @@ Read an original price and a discount percentage on separate lines. The final pr
 
 ## Requirements
 
-- Print the final price with exactly two digits after the decimal point, or exactly `Invalid input`.
+- Prompt with `Enter the price: ` and `Enter the discount percentage: ` before reading each value.
+- Print exactly `The final price is X.`, where X is the final price with exactly two digits after the decimal point, or exactly `Invalid input.`.
 - The input is two values on separate lines, first the original price (a decimal number) and then the discount percentage (a number).
-- The output is a single decimal number with exactly two digits after the decimal point, or a single phrase.
-- Validate both values before computing, and print no other text.
+- Validate both values before computing.
 
 ## Example Execution
 
 ```text
-100
-20
-80.00
+Enter the price: 100
+Enter the discount percentage: 20
+The final price is 80.00.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 50<br>0 | 50.00 | Boundary case with no discount |
-| 200<br>100 | 0.00 | Boundary case with a full discount |
-| 99.99<br>10 | 89.99 | Normal case with a fractional price |
-| -5<br>10 | Invalid input | Edge case with a negative price |
-| 100<br>120 | Invalid input | Edge case with a discount above 100 |
+| 50<br>0 | Enter the price: 50<br>Enter the discount percentage: 0<br>The final price is 50.00. | Boundary case with no discount |
+| 200<br>100 | Enter the price: 200<br>Enter the discount percentage: 100<br>The final price is 0.00. | Boundary case with a full discount |
+| 99.99<br>10 | Enter the price: 99.99<br>Enter the discount percentage: 10<br>The final price is 89.99. | Normal case with a fractional price |
+| -5<br>10 | Enter the price: -5<br>Enter the discount percentage: 10<br>Invalid input. | Edge case with a negative price |
+| 100<br>120 | Enter the price: 100<br>Enter the discount percentage: 120<br>Invalid input. | Edge case with a discount above 100 |
 
 ## Constraints
 

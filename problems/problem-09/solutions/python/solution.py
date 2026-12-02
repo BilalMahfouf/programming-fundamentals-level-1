@@ -1,4 +1,4 @@
-units = int(input())
+units = int(input("Enter the number of units: "))
 
 if units <= 100:
     rate = 5
@@ -11,4 +11,4 @@ else:
 
 bill = units * rate
 
-print(f"{bill:.2f}")
+print(f"The electricity bill is {bill:.2f}.")

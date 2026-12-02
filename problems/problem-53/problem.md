@@ -12,6 +12,7 @@ Build a grade program that stores several students, each with a name and an inte
 - Validate user input.
 - Input is a sequence of menu choices, names, and marks typed at the prompts.
 - Output is the exact menu, prompts, and messages shown in this problem.
+- Prompt with `Enter choice: ` for every menu selection, `Enter name: ` for each student name, and `Enter marks: ` for each mark.
 - Print `Invalid marks.` for a mark that is not a whole number or is outside 0 to 100.
 - Print `No students added.` when displaying students or calculating the average with no students stored.
 
@@ -64,10 +65,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `2`, `4` | `No students added.`<br>`Goodbye!` | Edge case |
-| `3`, `4` | `No students added.`<br>`Goodbye!` | Edge case |
-| `1`, `Cat`, `101`, `2`, `4` | `Invalid marks.`<br>`No students added.`<br>`Goodbye!` | Boundary case |
-| `1`, `Dan`, `0`, `1`, `Eve`, `100`, `3`, `4` | `Student added.`<br>`Student added.`<br>`Average marks: 50.00`<br>`Goodbye!` | Boundary case |
+| `2`, `4` | --- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 2<br>No students added.<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `3`, `4` | --- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 3<br>No students added.<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `1`, `Cat`, `101`, `2`, `4` | --- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 1<br>Enter name: Cat<br>Enter marks: 101<br>Invalid marks.<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 2<br>No students added.<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Boundary case |
+| `1`, `Dan`, `0`, `1`, `Eve`, `100`, `3`, `4` | --- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 1<br>Enter name: Dan<br>Enter marks: 0<br>Student added.<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 1<br>Enter name: Eve<br>Enter marks: 100<br>Student added.<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 3<br>Average marks: 50.00<br>--- Grade Menu ---<br>1. Add Student<br>2. Display Students<br>3. Average Marks<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Boundary case |
 
 ## Constraints
 

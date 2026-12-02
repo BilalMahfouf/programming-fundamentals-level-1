@@ -17,9 +17,23 @@ std::string remove_spaces(const std::string& text)
 int main()
 {
     std::string line;
-    std::getline(std::cin, line);
 
-    std::cout << remove_spaces(line) << std::endl;
+    std::cout << "Enter a line of text: ";
+    std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
+
+    std::string cleaned = remove_spaces(line);
+    if (!cleaned.empty())
+    {
+        std::cout << "The string without spaces is " << cleaned << "." << std::endl;
+    }
+    else
+    {
+        std::cout << "The string without spaces is empty." << std::endl;
+    }
 
     return 0;
 }

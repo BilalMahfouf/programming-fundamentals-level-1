@@ -6,27 +6,26 @@ Write a program that reads a non-negative integer N and calculates its factorial
 
 ## Requirements
 
-- Output N! as a single integer on its own line.
-- The input is a single non-negative integer N.
-- The output is exactly one line containing one integer, with no labels or extra text.
-- Treat 0! as equal to 1.
+- Prompt with `Enter a number: ` and read a single non-negative integer N.
+- Compute N! by multiplying the whole numbers from 1 through N; treat 0! as equal to 1.
+- Print the result as `The factorial is <value>.`, replacing `<value>` with the computed factorial.
 
 ## Example Execution
 
 ```text
-5
-120
+Enter a number: 5
+The factorial is 120.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 0 | 1 | Boundary case — factorial of zero |
-| 1 | 1 | Boundary case — smallest positive value |
-| 3 | 6 | Normal case |
-| 10 | 3628800 | Edge case — larger value |
-| 12 | 479001600 | Edge case — maximum allowed value |
+| 0 | Enter a number: 0<br>The factorial is 1. | Boundary case — factorial of zero |
+| 1 | Enter a number: 1<br>The factorial is 1. | Boundary case — smallest positive value |
+| 3 | Enter a number: 3<br>The factorial is 6. | Normal case |
+| 10 | Enter a number: 10<br>The factorial is 3628800. | Edge case — larger value |
+| 12 | Enter a number: 12<br>The factorial is 479001600. | Edge case — maximum allowed value |
 
 ## Constraints
 

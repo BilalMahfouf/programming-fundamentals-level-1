@@ -29,7 +29,7 @@ def analyze_text(text):
     return uppercase, lowercase, digits, spaces
 
 
-line = input()
+line = input("Enter a line of text: ")
 uppercase, lowercase, digits, spaces = analyze_text(line)
 print("Uppercase:", uppercase)
 print("Lowercase:", lowercase)

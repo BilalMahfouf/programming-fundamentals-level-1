@@ -6,9 +6,10 @@ std::string decimal_to_binary(unsigned long long number);
 int main()
 {
     unsigned long long number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
-    std::cout << decimal_to_binary(number) << '\n';
+    std::cout << "The binary representation is " << decimal_to_binary(number) << ".\n";
     return 0;
 }
 

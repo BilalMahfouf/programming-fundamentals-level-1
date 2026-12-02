@@ -6,27 +6,27 @@ Read one whole number representing units of electricity used. The rate per unit 
 
 ## Requirements
 
-- Print the bill with exactly two digits after the decimal point.
+- Prompt with `Enter the number of units: ` before reading the whole number of units.
+- Print exactly `The electricity bill is X.`, where X is the bill with exactly two digits after the decimal point.
 - The input is a single whole number of units on one line.
-- The output is a single decimal number with exactly two digits after the decimal point.
 - Choose one rate based on the slab the units fall into and apply it to all units.
 
 ## Example Execution
 
 ```text
-150
-1050.00
+Enter the number of units: 150
+The electricity bill is 1050.00.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 0 | 0.00 | Edge case with zero units |
-| 100 | 500.00 | Boundary case at the top of the first slab |
-| 101 | 707.00 | Boundary case at the start of the second slab |
-| 500 | 4500.00 | Boundary case at the top of the third slab |
-| 10000 | 110000.00 | Boundary case at the largest input |
+| 0 | Enter the number of units: 0<br>The electricity bill is 0.00. | Edge case with zero units |
+| 100 | Enter the number of units: 100<br>The electricity bill is 500.00. | Boundary case at the top of the first slab |
+| 101 | Enter the number of units: 101<br>The electricity bill is 707.00. | Boundary case at the start of the second slab |
+| 500 | Enter the number of units: 500<br>The electricity bill is 4500.00. | Boundary case at the top of the third slab |
+| 10000 | Enter the number of units: 10000<br>The electricity bill is 110000.00. | Boundary case at the largest input |
 
 ## Constraints
 

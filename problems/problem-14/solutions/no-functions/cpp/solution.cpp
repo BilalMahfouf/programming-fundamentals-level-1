@@ -3,6 +3,7 @@
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
     long long factorial = 1;
@@ -11,7 +12,7 @@ int main()
         factorial *= factor;
     }
 
-    std::cout << factorial << '\n';
+    std::cout << "The factorial is " << factorial << ".\n";
 
     return 0;
 }

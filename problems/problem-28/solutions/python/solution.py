@@ -10,9 +10,10 @@ def is_prime(n):
     return True
 
 
-start = int(input())
-end = int(input())
+start = int(input("Enter the start: "))
+end = int(input("Enter the end: "))
 
+print("The prime numbers in the range are:")
 for value in range(start, end + 1):
     if is_prime(value):
         print(value)

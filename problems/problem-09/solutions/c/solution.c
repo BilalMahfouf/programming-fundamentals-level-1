@@ -6,6 +6,8 @@ int main(void)
     int rate;
     double bill;
 
+    printf("Enter the number of units: ");
+    fflush(stdout);
     scanf("%d", &units);
 
     if (units <= 100) {
@@ -20,7 +22,7 @@ int main(void)
 
     bill = units * rate;
 
-    printf("%.2f\n", bill);
+    printf("The electricity bill is %.2f.\n", bill);
 
     return 0;
 }

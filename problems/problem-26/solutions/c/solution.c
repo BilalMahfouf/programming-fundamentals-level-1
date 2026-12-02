@@ -7,12 +7,14 @@ int main(void)
     unsigned long long number;
     char binary[64];
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%llu", &number) != 1) {
         return 1;
     }
 
     decimal_to_binary(number, binary);
-    printf("%s\n", binary);
+    printf("The binary representation is %s.\n", binary);
 
     return 0;
 }

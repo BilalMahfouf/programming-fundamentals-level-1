@@ -16,11 +16,11 @@ def find_pattern(text, pattern):
     return -1
 
 
-line = input()
-pattern = input()
+line = input("Enter a line of text: ")
+pattern = input("Enter the word to find: ")
 index = find_pattern(line, pattern)
 
 if index == -1:
-    print("Not found")
+    print("Not found.")
 else:
-    print(index)
+    print(f"Found at index {index}.")

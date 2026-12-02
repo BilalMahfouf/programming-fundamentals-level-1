@@ -1,5 +1,5 @@
-first = int(input())
-second = int(input())
+first = int(input("Enter the first number: "))
+second = int(input("Enter the second number: "))
 
 smaller = first
 if second < smaller:
@@ -12,4 +12,4 @@ while candidate <= smaller:
         greatest_common_divisor = candidate
     candidate = candidate + 1
 
-print(greatest_common_divisor)
+print(f"The GCD is {greatest_common_divisor}.")

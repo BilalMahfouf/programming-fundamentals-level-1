@@ -7,6 +7,7 @@ std::vector<int> read_values(int count)
 
     for (int index = 0; index < count; index++) {
         int value;
+        std::cout << "Enter value " << (index + 1) << ": ";
         std::cin >> value;
         values.push_back(value);
     }
@@ -46,13 +47,16 @@ void print_values(const std::vector<int>& values)
 int main()
 {
     int count;
+    std::cout << "Enter the count: ";
     std::cin >> count;
 
     std::vector<int> values = read_values(count);
     int k;
+    std::cout << "Enter the number of positions to rotate: ";
     std::cin >> k;
 
     rotate_right(values, k);
+    std::cout << "The rotated array is:\n";
     print_values(values);
 
     return 0;

@@ -1,7 +1,7 @@
 def read_values(count):
     values = []
-    for _ in range(count):
-        values.append(int(input()))
+    for index in range(count):
+        values.append(int(input(f"Enter value {index + 1}: ")))
     return values
 
 
@@ -17,10 +17,10 @@ def find_second_largest_distinct(values):
     return second
 
 
-count = int(input())
+count = int(input("Enter the count: "))
 values = read_values(count)
 second = find_second_largest_distinct(values)
 if second is None:
-    print("Not enough distinct values")
+    print("Not enough distinct values.")
 else:
-    print(second)
+    print(f"The second-largest element is {second}.")

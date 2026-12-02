@@ -3,5 +3,6 @@ def print_numbers(limit):
         print(number)
 
 
-limit = int(input())
+limit = int(input("Enter the count: "))
+print(f"The numbers from 1 to {limit} are:")
 print_numbers(limit)

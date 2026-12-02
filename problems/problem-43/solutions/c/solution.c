@@ -20,11 +20,20 @@ int main(void)
     char line[512];
     char reversed[512];
 
+    printf("Enter a line of text: ");
+    fflush(stdout);
     fgets(line, sizeof(line), stdin);
-    line[strcspn(line, "\n")] = '\0';
+    line[strcspn(line, "\r\n")] = '\0';
 
     reverse_text(line, reversed);
-    printf("%s\n", reversed);
+    if (reversed[0] != '\0')
+    {
+        printf("The reversed string is %s.\n", reversed);
+    }
+    else
+    {
+        printf("The reversed string is empty.\n");
+    }
 
     return 0;
 }

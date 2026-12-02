@@ -6,16 +6,15 @@ Read one line of text and count four kinds of characters. Report the number of E
 
 ## Requirements
 
-- Print four counts: uppercase letters, lowercase letters, digits, and ordinary spaces.
-- The input is one line of text.
-- The output is four lines: `Uppercase: X`, `Lowercase: Y`, `Digits: Z`, and `Spaces: W`, where each value is a whole number.
+- Prompt with exactly `Enter a line of text: `, then read one line of text.
+- Print exactly four lines: `Uppercase: W`, `Lowercase: X`, `Digits: Y`, and `Spaces: Z`, where each value is a whole number.
 - Count only English uppercase letters, English lowercase letters, decimal digits, and ordinary space characters, and ignore all other characters.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-Hello 123
+Enter a line of text: Hello 123
 Uppercase: 1
 Lowercase: 4
 Digits: 3
@@ -28,11 +27,11 @@ Here `·` marks a space and `(empty line)` marks a line with no characters.
 
 | Input | Expected Output | Description |
 |---|---|---|
-| ABC xyz | Uppercase: 3<br>Lowercase: 3<br>Digits: 0<br>Spaces: 1 | Normal case |
-| a1!·b2? | Uppercase: 0<br>Lowercase: 2<br>Digits: 2<br>Spaces: 1 | Edge case (punctuation ignored) |
-| (empty line) | Uppercase: 0<br>Lowercase: 0<br>Digits: 0<br>Spaces: 0 | Boundary case |
-| 12345 | Uppercase: 0<br>Lowercase: 0<br>Digits: 5<br>Spaces: 0 | Normal case |
-| ··· | Uppercase: 0<br>Lowercase: 0<br>Digits: 0<br>Spaces: 3 | Edge case |
+| ABC xyz | Enter a line of text: ABC xyz<br>Uppercase: 3<br>Lowercase: 3<br>Digits: 0<br>Spaces: 1 | Normal case |
+| a1!·b2? | Enter a line of text: a1!·b2?<br>Uppercase: 0<br>Lowercase: 2<br>Digits: 2<br>Spaces: 1 | Edge case (punctuation ignored) |
+| (empty line) | Enter a line of text: <br>Uppercase: 0<br>Lowercase: 0<br>Digits: 0<br>Spaces: 0 | Boundary case |
+| 12345 | Enter a line of text: 12345<br>Uppercase: 0<br>Lowercase: 0<br>Digits: 5<br>Spaces: 0 | Normal case |
+| ··· | Enter a line of text: ···<br>Uppercase: 0<br>Lowercase: 0<br>Digits: 0<br>Spaces: 3 | Edge case |
 
 ## Constraints
 

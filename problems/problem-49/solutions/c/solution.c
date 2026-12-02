@@ -64,8 +64,10 @@ int main(void)
     int longest_word = 0;
     double average = 0.0;
 
+    printf("Enter a line of text: ");
+    fflush(stdout);
     fgets(line, sizeof(line), stdin);
-    line[strcspn(line, "\n")] = '\0';
+    line[strcspn(line, "\r\n")] = '\0';
 
     analyze_words(line, &word_count, &longest_word, &average);
 

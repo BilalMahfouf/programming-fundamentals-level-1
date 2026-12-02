@@ -6,9 +6,12 @@ int main()
 {
     int first = 0;
     int second = 0;
-    std::cin >> first >> second;
+    std::cout << "Enter the first number: ";
+    std::cin >> first;
+    std::cout << "Enter the second number: ";
+    std::cin >> second;
 
-    std::cout << gcd(first, second) << '\n';
+    std::cout << "The GCD is " << gcd(first, second) << ".\n";
 
     return 0;
 }

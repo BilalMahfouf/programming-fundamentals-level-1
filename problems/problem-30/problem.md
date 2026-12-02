@@ -6,8 +6,8 @@ Write a guessing game in which the program secretly chooses a whole number from 
 
 ## Requirements
 
-- Choose a secret whole number from 1 to 100 when the program starts; it must not be shown to the player.
-- Read guesses from input, one per line, until the correct number is entered.
+- Choose a secret whole number from 1 to 100 when the program starts; it must not be shown to the player. The secret is random, so the examples show one possible run.
+- Prompt with `Enter your guess: ` before each guess, then read guesses from input, one per line, until the correct number is entered.
 - After each guess, print `Too high` if the guess is greater than the secret, `Too low` if it is smaller, or `Correct!` if it matches.
 - Accept only whole numbers from 1 to 100; for anything else print `Invalid guess` and read another guess.
 - Count every guess entered, including invalid ones, and print `Attempts: X` after `Correct!`.
@@ -16,11 +16,11 @@ Write a guessing game in which the program secretly chooses a whole number from 
 ## Example Execution
 
 ```text
-50
+Enter your guess: 50
 Too high
-25
+Enter your guess: 25
 Too low
-37
+Enter your guess: 37
 Correct!
 Attempts: 3
 ```
@@ -29,11 +29,11 @@ Attempts: 3
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 30<br>abc<br>50<br>40 | Too low<br>Invalid guess<br>Too high<br>Correct!<br>Attempts: 4 | Normal case (secret 40, invalid guess) |
-| 1 | Correct!<br>Attempts: 1 | Boundary case (secret 1) |
-| 0<br>101<br>50 | Invalid guess<br>Invalid guess<br>Correct!<br>Attempts: 3 | Edge case (out-of-range guesses; secret 50) |
-| 100<br>99 | Too high<br>Correct!<br>Attempts: 2 | Boundary case (secret 99) |
-| 50.5<br>75<br>60 | Invalid guess<br>Too high<br>Correct!<br>Attempts: 3 | Edge case (non-whole guess; secret 60) |
+| 30<br>abc<br>50<br>40 | Enter your guess: 30<br>Too low<br>Enter your guess: abc<br>Invalid guess<br>Enter your guess: 50<br>Too high<br>Enter your guess: 40<br>Correct!<br>Attempts: 4 | Normal case (secret 40, invalid guess) |
+| 1 | Enter your guess: 1<br>Correct!<br>Attempts: 1 | Boundary case (secret 1) |
+| 0<br>101<br>50 | Enter your guess: 0<br>Invalid guess<br>Enter your guess: 101<br>Invalid guess<br>Enter your guess: 50<br>Correct!<br>Attempts: 3 | Edge case (out-of-range guesses; secret 50) |
+| 100<br>99 | Enter your guess: 100<br>Too high<br>Enter your guess: 99<br>Correct!<br>Attempts: 2 | Boundary case (secret 99) |
+| 50.5<br>75<br>60 | Enter your guess: 50.5<br>Invalid guess<br>Enter your guess: 75<br>Too high<br>Enter your guess: 60<br>Correct!<br>Attempts: 3 | Edge case (non-whole guess; secret 60) |
 
 ## Constraints
 

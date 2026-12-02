@@ -8,6 +8,8 @@ int main(void)
     char line[64];
     int index;
 
+    printf("Enter a binary number: ");
+    fflush(stdout);
     if (fgets(line, sizeof(line), stdin) == NULL) {
         return 1;
     }
@@ -20,9 +22,9 @@ int main(void)
     }
 
     if (is_valid_binary(line)) {
-        printf("%llu\n", binary_to_decimal(line));
+        printf("The decimal value is %llu.\n", binary_to_decimal(line));
     } else {
-        printf("Invalid binary number\n");
+        printf("Invalid input.\n");
     }
 
     return 0;

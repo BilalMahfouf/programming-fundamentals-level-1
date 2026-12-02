@@ -33,7 +33,7 @@ def analyze_words(text):
     return word_count, longest_word, average
 
 
-line = input()
+line = input("Enter a line of text: ")
 words, longest, average = analyze_words(line)
 print("Words:", words)
 print("Longest word length:", longest)

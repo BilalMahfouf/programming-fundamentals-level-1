@@ -7,8 +7,12 @@ int main()
     int start = 0;
     int end = 0;
 
-    std::cin >> start >> end;
+    std::cout << "Enter the start: ";
+    std::cin >> start;
+    std::cout << "Enter the end: ";
+    std::cin >> end;
 
+    std::cout << "The prime numbers in the range are:\n";
     for (int value = start; value <= end; ++value)
     {
         if (is_prime(value))

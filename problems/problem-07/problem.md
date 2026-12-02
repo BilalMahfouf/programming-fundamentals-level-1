@@ -6,27 +6,27 @@ Read one floating-point number representing a temperature in Celsius. Convert it
 
 ## Requirements
 
-- Print the Fahrenheit value with exactly two digits after the decimal point.
+- Prompt with `Enter the temperature in Celsius: ` before reading the decimal number.
+- Print exactly `The temperature in Fahrenheit is X.`, where X is the Fahrenheit value with exactly two digits after the decimal point.
 - The input is a single decimal number (Celsius) on one line.
-- The output is a single decimal number with exactly two digits after the decimal point.
-- Print no degree symbol, unit label, or any other text.
+- The output is a single descriptive sentence on one line, printed right after the prompt.
 
 ## Example Execution
 
 ```text
-0
-32.00
+Enter the temperature in Celsius: 0
+The temperature in Fahrenheit is 32.00.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 100 | 212.00 | Normal case |
-| -40 | -40.00 | Boundary case |
-| 37.5 | 99.50 | Normal case with a fractional input |
-| -100 | -148.00 | Boundary case |
-| 200 | 392.00 | Edge case |
+| 100 | Enter the temperature in Celsius: 100<br>The temperature in Fahrenheit is 212.00. | Normal case |
+| -40 | Enter the temperature in Celsius: -40<br>The temperature in Fahrenheit is -40.00. | Boundary case |
+| 37.5 | Enter the temperature in Celsius: 37.5<br>The temperature in Fahrenheit is 99.50. | Normal case with a fractional input |
+| -100 | Enter the temperature in Celsius: -100<br>The temperature in Fahrenheit is -148.00. | Boundary case |
+| 200 | Enter the temperature in Celsius: 200<br>The temperature in Fahrenheit is 392.00. | Edge case |
 
 ## Constraints
 

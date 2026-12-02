@@ -13,6 +13,7 @@ Build a bill generator for a small shop. The user enters items one at a time, gi
 - Validate user input.
 - Input is item names, prices, and quantities typed at the prompts, ending with the exact word `done`.
 - Output is the exact prompts and lines shown in this problem, with all money values using two digits after the decimal point.
+- Prompt with `Enter item name (or 'done' to finish): ` for each item, `Enter price: ` for its price, and `Enter quantity: ` for its quantity.
 - Reject a price or quantity that is not a number or is not greater than zero with `Invalid input.`, then ask for that value again.
 - Print the item lines and the three summary lines only after the user finishes entering items.
 
@@ -37,10 +38,10 @@ Total: 21.45
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `Pen`, `0`, `2.50`, `2`, `done` | `Invalid input.`<br>`Pen x 2 = 5.00`<br>`Subtotal: 5.00`<br>`Tax (10%): 0.50`<br>`Total: 5.50` | Boundary case |
-| `done` | `Subtotal: 0.00`<br>`Tax (10%): 0.00`<br>`Total: 0.00` | Edge case |
-| `Note`, `abc`, `3`, `1`, `done` | `Invalid input.`<br>`Note x 1 = 3.00`<br>`Subtotal: 3.00`<br>`Tax (10%): 0.30`<br>`Total: 3.30` | Edge case |
-| `Cup`, `4.99`, `10`, `done` | `Cup x 10 = 49.90`<br>`Subtotal: 49.90`<br>`Tax (10%): 4.99`<br>`Total: 54.89` | Normal case |
+| `Pen`, `0`, `2.50`, `2`, `done` | Enter item name (or 'done' to finish): Pen<br>Enter price: 0<br>Invalid input.<br>Enter price: 2.50<br>Enter quantity: 2<br>Enter item name (or 'done' to finish): done<br>Pen x 2 = 5.00<br>Subtotal: 5.00<br>Tax (10%): 0.50<br>Total: 5.50 | Boundary case |
+| `done` | Enter item name (or 'done' to finish): done<br>Subtotal: 0.00<br>Tax (10%): 0.00<br>Total: 0.00 | Edge case |
+| `Note`, `abc`, `3`, `1`, `done` | Enter item name (or 'done' to finish): Note<br>Enter price: abc<br>Invalid input.<br>Enter price: 3<br>Enter quantity: 1<br>Enter item name (or 'done' to finish): done<br>Note x 1 = 3.00<br>Subtotal: 3.00<br>Tax (10%): 0.30<br>Total: 3.30 | Edge case |
+| `Cup`, `4.99`, `10`, `done` | Enter item name (or 'done' to finish): Cup<br>Enter price: 4.99<br>Enter quantity: 10<br>Enter item name (or 'done' to finish): done<br>Cup x 10 = 49.90<br>Subtotal: 49.90<br>Tax (10%): 4.99<br>Total: 54.89 | Normal case |
 
 ## Constraints
 

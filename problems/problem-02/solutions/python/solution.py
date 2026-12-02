@@ -1,8 +1,8 @@
-number = int(input())
+number = int(input("Enter a number: "))
 
 if number > 0:
-    print("Positive")
+    print("The number is positive.")
 elif number < 0:
-    print("Negative")
+    print("The number is negative.")
 else:
-    print("Zero")
+    print("The number is zero.")

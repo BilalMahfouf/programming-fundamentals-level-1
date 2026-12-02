@@ -6,11 +6,13 @@ int main(void)
 {
     int limit;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &limit) != 1) {
         return 1;
     }
 
-    printf("%lld\n", sum_up_to(limit));
+    printf("The sum is %lld.\n", sum_up_to(limit));
     return 0;
 }
 

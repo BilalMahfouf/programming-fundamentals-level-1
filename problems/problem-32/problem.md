@@ -6,19 +6,19 @@ Read a count N, then read N whole numbers. Add them all together and find their 
 
 ## Requirements
 
+- Before reading the count, print exactly `Enter the count: `; before each of the N values, print exactly `Enter value 1: `, `Enter value 2: `, and so on up to `Enter value N: `.
 - Print exactly `Sum: X` on the first line, where X is the total of all values, and exactly `Average: Y` on the second line, where Y is the average with exactly two digits after the decimal point.
 - The input starts with a whole number N, followed by N whole numbers, each on its own line.
-- The output is exactly two lines: the sum and the average.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-4
-10
-20
-30
-40
+Enter the count: 4
+Enter value 1: 10
+Enter value 2: 20
+Enter value 3: 30
+Enter value 4: 40
 Sum: 100
 Average: 25.00
 ```
@@ -27,10 +27,10 @@ Average: 25.00
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 1<br>7 | Sum: 7<br>Average: 7.00 | Boundary case |
-| 3<br>1<br>2<br>2 | Sum: 5<br>Average: 1.67 | Normal case |
-| 3<br>-1<br>-2<br>-3 | Sum: -6<br>Average: -2.00 | Edge case |
-| 4<br>0<br>0<br>0<br>0 | Sum: 0<br>Average: 0.00 | Edge case |
+| 1<br>7 | Enter the count: 1<br>Enter value 1: 7<br>Sum: 7<br>Average: 7.00 | Boundary case |
+| 3<br>1<br>2<br>2 | Enter the count: 3<br>Enter value 1: 1<br>Enter value 2: 2<br>Enter value 3: 2<br>Sum: 5<br>Average: 1.67 | Normal case |
+| 3<br>-1<br>-2<br>-3 | Enter the count: 3<br>Enter value 1: -1<br>Enter value 2: -2<br>Enter value 3: -3<br>Sum: -6<br>Average: -2.00 | Edge case |
+| 4<br>0<br>0<br>0<br>0 | Enter the count: 4<br>Enter value 1: 0<br>Enter value 2: 0<br>Enter value 3: 0<br>Enter value 4: 0<br>Sum: 0<br>Average: 0.00 | Edge case |
 
 ## Constraints
 

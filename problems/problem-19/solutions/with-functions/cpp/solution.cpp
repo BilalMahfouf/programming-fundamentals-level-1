@@ -5,15 +5,16 @@ bool is_prime(int number);
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
     if (is_prime(number))
     {
-        std::cout << "Prime\n";
+        std::cout << "The number is prime.\n";
     }
     else
     {
-        std::cout << "Not a prime\n";
+        std::cout << "The number is not prime.\n";
     }
 
     return 0;

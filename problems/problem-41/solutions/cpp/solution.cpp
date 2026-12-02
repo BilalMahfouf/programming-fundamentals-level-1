@@ -14,9 +14,15 @@ int count_characters(const std::string& text)
 int main()
 {
     std::string line;
-    std::getline(std::cin, line);
 
-    std::cout << count_characters(line) << std::endl;
+    std::cout << "Enter a line of text: ";
+    std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
+
+    std::cout << "The string length is " << count_characters(line) << "." << std::endl;
 
     return 0;
 }

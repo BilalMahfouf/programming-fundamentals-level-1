@@ -23,16 +23,18 @@ int main(void)
 {
     char line[512];
 
+    printf("Enter a line of text: ");
+    fflush(stdout);
     fgets(line, sizeof(line), stdin);
-    line[strcspn(line, "\n")] = '\0';
+    line[strcspn(line, "\r\n")] = '\0';
 
     if (is_palindrome(line))
     {
-        printf("Palindrome\n");
+        printf("The string is a palindrome.\n");
     }
     else
     {
-        printf("Not a palindrome\n");
+        printf("The string is not a palindrome.\n");
     }
 
     return 0;

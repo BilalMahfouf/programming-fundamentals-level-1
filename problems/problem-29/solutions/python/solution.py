@@ -13,6 +13,6 @@ def count_digit_occurrences(number, digit):
     return count
 
 
-number = int(input())
-digit = int(input())
-print(count_digit_occurrences(number, digit))
+number = int(input("Enter a number: "))
+digit = int(input("Enter the digit to count: "))
+print(f"The digit {digit} appears {count_digit_occurrences(number, digit)} times.")

@@ -3,6 +3,7 @@
 int main()
 {
     long long value = 0;
+    std::cout << "Enter a number: ";
     std::cin >> value;
 
     bool negative = value < 0;
@@ -19,7 +20,7 @@ int main()
         reversed = -reversed;
     }
 
-    std::cout << reversed << '\n';
+    std::cout << "The reversed number is " << reversed << ".\n";
 
     return 0;
 }

@@ -1,6 +1,6 @@
-first = int(input())
-second = int(input())
-third = int(input())
+first = int(input("Enter the first number: "))
+second = int(input("Enter the second number: "))
+third = int(input("Enter the third number: "))
 
 largest = first
 
@@ -9,4 +9,4 @@ if second > largest:
 if third > largest:
     largest = third
 
-print(largest)
+print(f"The largest number is {largest}.")

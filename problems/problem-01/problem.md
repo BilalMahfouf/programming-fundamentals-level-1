@@ -6,27 +6,27 @@ Read one whole number. Decide whether the number is even or odd. Print the word 
 
 ## Requirements
 
-- Print exactly `Even` for an even number and exactly `Odd` for an odd number.
+- Prompt with `Enter a number: ` before reading the whole number.
+- Print exactly `The number is even.` for an even number and exactly `The number is odd.` for an odd number.
 - The input is a single whole number on one line.
-- The output is a single word on one line.
-- Print nothing except that word.
+- The output is a single descriptive sentence on one line, printed right after the prompt.
 
 ## Example Execution
 
 ```text
-7
-Odd
+Enter a number: 7
+The number is odd.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 10 | Even | Normal case |
-| 3 | Odd | Normal case |
-| 0 | Even | Edge case |
-| -9 | Odd | Boundary case |
-| 1000000000 | Even | Boundary case |
+| 10 | Enter a number: 10<br>The number is even. | Normal case |
+| 3 | Enter a number: 3<br>The number is odd. | Normal case |
+| 0 | Enter a number: 0<br>The number is even. | Edge case |
+| -9 | Enter a number: -9<br>The number is odd. | Boundary case |
+| 1000000000 | Enter a number: 1000000000<br>The number is even. | Boundary case |
 
 ## Constraints
 

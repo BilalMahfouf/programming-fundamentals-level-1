@@ -10,4 +10,4 @@ def read_positive(message):
 
 
 valid_number = read_positive("Enter a positive integer: ")
-print(valid_number)
+print(f"The positive integer is {valid_number}.")

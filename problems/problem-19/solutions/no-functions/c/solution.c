@@ -6,6 +6,8 @@ int main(void)
     int prime = 1;
     int divisor;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &value) != 1) {
         return 1;
     }
@@ -22,9 +24,9 @@ int main(void)
     }
 
     if (prime) {
-        printf("Prime\n");
+        printf("The number is prime.\n");
     } else {
-        printf("Not a prime\n");
+        printf("The number is not prime.\n");
     }
 
     return 0;

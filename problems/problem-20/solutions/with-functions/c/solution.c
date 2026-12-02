@@ -7,11 +7,19 @@ int main(void)
     int first;
     int second;
 
-    if (scanf("%d %d", &first, &second) != 2) {
+    printf("Enter the first number: ");
+    fflush(stdout);
+    if (scanf("%d", &first) != 1) {
         return 1;
     }
 
-    printf("%d\n", gcd(first, second));
+    printf("Enter the second number: ");
+    fflush(stdout);
+    if (scanf("%d", &second) != 1) {
+        return 1;
+    }
+
+    printf("The GCD is %d.\n", gcd(first, second));
     return 0;
 }
 

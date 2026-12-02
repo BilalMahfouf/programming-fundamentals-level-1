@@ -8,8 +8,12 @@ int main()
     long long number = 0;
     int digit = 0;
 
-    std::cin >> number >> digit;
-    std::cout << count_digit_occurrences(number, digit) << '\n';
+    std::cout << "Enter a number: ";
+    std::cin >> number;
+    std::cout << "Enter the digit to count: ";
+    std::cin >> digit;
+    std::cout << "The digit " << digit << " appears "
+              << count_digit_occurrences(number, digit) << " times.\n";
 
     return 0;
 }

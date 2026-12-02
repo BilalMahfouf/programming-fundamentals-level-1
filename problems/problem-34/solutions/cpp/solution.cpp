@@ -7,6 +7,7 @@ std::vector<int> read_values(int count)
 
     for (int index = 0; index < count; index++) {
         int value;
+        std::cout << "Enter value " << (index + 1) << ": ";
         std::cin >> value;
         values.push_back(value);
     }
@@ -35,6 +36,7 @@ void count_even_odd(const std::vector<int>& values, int& even_count, int& odd_co
 int main()
 {
     int count;
+    std::cout << "Enter the count: ";
     std::cin >> count;
 
     std::vector<int> values = read_values(count);

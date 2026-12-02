@@ -7,6 +7,7 @@ std::vector<int> read_values(int count)
 
     for (int index = 0; index < count; index++) {
         int value;
+        std::cout << "Enter value " << (index + 1) << ": ";
         std::cin >> value;
         values.push_back(value);
     }
@@ -26,17 +27,20 @@ int linear_search(const std::vector<int>& values, int target)
 int main()
 {
     int count;
+    std::cout << "Enter the count: ";
     std::cin >> count;
 
     std::vector<int> values = read_values(count);
+
     int target;
+    std::cout << "Enter the value to search for: ";
     std::cin >> target;
 
     int found_index = linear_search(values, target);
     if (found_index == -1) {
-        std::cout << "Not found" << '\n';
+        std::cout << "Not found.\n";
     } else {
-        std::cout << found_index << '\n';
+        std::cout << "Found at index " << found_index << ".\n";
     }
 
     return 0;

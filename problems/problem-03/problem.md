@@ -6,29 +6,29 @@ Read three whole numbers, one on each line. Find the largest of the three values
 
 ## Requirements
 
-- Print the single largest value as a whole number on one line.
+- Prompt with `Enter the first number: `, `Enter the second number: `, and `Enter the third number: ` before reading each whole number.
+- Print exactly `The largest number is X.`, where X is the largest of the three values as a whole number.
 - The input is three whole numbers, one per line.
-- The output is one whole number on its own line.
-- When the largest value is shared by several numbers, print it only once and print no other text.
+- When the largest value is shared by several numbers, print the sentence only once.
 
 ## Example Execution
 
 ```text
-3
-9
-5
-9
+Enter the first number: 3
+Enter the second number: 9
+Enter the third number: 5
+The largest number is 9.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 10<br>20<br>30 | 30 | Normal case |
-| -2<br>-5<br>-1 | -1 | Boundary case with negative numbers |
-| 7<br>7<br>2 | 7 | Edge case with a tie for the largest |
-| 1<br>1<br>1 | 1 | Edge case with all values tied |
-| 0<br>0<br>0 | 0 | Edge case with zeros |
+| 10<br>20<br>30 | Enter the first number: 10<br>Enter the second number: 20<br>Enter the third number: 30<br>The largest number is 30. | Normal case |
+| -2<br>-5<br>-1 | Enter the first number: -2<br>Enter the second number: -5<br>Enter the third number: -1<br>The largest number is -1. | Boundary case with negative numbers |
+| 7<br>7<br>2 | Enter the first number: 7<br>Enter the second number: 7<br>Enter the third number: 2<br>The largest number is 7. | Edge case with a tie for the largest |
+| 1<br>1<br>1 | Enter the first number: 1<br>Enter the second number: 1<br>Enter the third number: 1<br>The largest number is 1. | Edge case with all values tied |
+| 0<br>0<br>0 | Enter the first number: 0<br>Enter the second number: 0<br>Enter the third number: 0<br>The largest number is 0. | Edge case with zeros |
 
 ## Constraints
 

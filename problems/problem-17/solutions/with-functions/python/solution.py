@@ -15,5 +15,5 @@ def reverse_number(number):
     return reversed_number
 
 
-number = int(input())
-print(reverse_number(number))
+number = int(input("Enter a number: "))
+print(f"The reversed number is {reverse_number(number)}.")

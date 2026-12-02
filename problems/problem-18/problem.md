@@ -6,27 +6,26 @@ A number is a palindrome if it reads the same forwards and backwards. Write a pr
 
 ## Requirements
 
-- Output `Palindrome` if the number reads the same forwards and backwards, otherwise output `Not a palindrome`.
-- The input is a single integer, which may be negative; its sign is ignored when checking.
-- The output is exactly one of those two text strings on its own line, with no other text.
-- Ignore a leading minus sign, and treat 0 as a palindrome.
+- Prompt with `Enter a number: ` and read a single integer, which may be negative; ignore its sign when checking.
+- Treat 0 as a palindrome.
+- Print `The number is a palindrome.` if the number reads the same forwards and backwards, otherwise print `The number is not a palindrome.`
 
 ## Example Execution
 
 ```text
-121
-Palindrome
+Enter a number: 121
+The number is a palindrome.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 0 | Palindrome | Boundary case — single digit |
-| 123 | Not a palindrome | Normal case — different forwards and backwards |
-| -121 | Palindrome | Normal case — negative sign ignored |
-| 10 | Not a palindrome | Edge case — trailing zero |
-| 12321 | Palindrome | Edge case — odd number of digits |
+| 0 | Enter a number: 0<br>The number is a palindrome. | Boundary case — single digit |
+| 123 | Enter a number: 123<br>The number is not a palindrome. | Normal case — different forwards and backwards |
+| -121 | Enter a number: -121<br>The number is a palindrome. | Normal case — negative sign ignored |
+| 10 | Enter a number: 10<br>The number is not a palindrome. | Edge case — trailing zero |
+| 12321 | Enter a number: 12321<br>The number is a palindrome. | Edge case — odd number of digits |
 
 ## Constraints
 

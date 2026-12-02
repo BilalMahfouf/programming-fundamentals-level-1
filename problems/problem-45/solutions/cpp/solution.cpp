@@ -34,9 +34,24 @@ int count_words(const std::string& text)
 int main()
 {
     std::string line;
-    std::getline(std::cin, line);
+    int word_count;
 
-    std::cout << count_words(line) << std::endl;
+    std::cout << "Enter a line of text: ";
+    std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
+
+    word_count = count_words(line);
+    if (word_count == 1)
+    {
+        std::cout << "The string has 1 word." << std::endl;
+    }
+    else
+    {
+        std::cout << "The string has " << word_count << " words." << std::endl;
+    }
 
     return 0;
 }

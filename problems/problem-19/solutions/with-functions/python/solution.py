@@ -10,8 +10,8 @@ def is_prime(n):
     return True
 
 
-number = int(input())
+number = int(input("Enter a number: "))
 if is_prime(number):
-    print("Prime")
+    print("The number is prime.")
 else:
-    print("Not a prime")
+    print("The number is not prime.")

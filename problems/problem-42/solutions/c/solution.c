@@ -38,8 +38,10 @@ int main(void)
     int vowels = 0;
     int consonants = 0;
 
+    printf("Enter a line of text: ");
+    fflush(stdout);
     fgets(line, sizeof(line), stdin);
-    line[strcspn(line, "\n")] = '\0';
+    line[strcspn(line, "\r\n")] = '\0';
 
     count_letters(line, &vowels, &consonants);
 

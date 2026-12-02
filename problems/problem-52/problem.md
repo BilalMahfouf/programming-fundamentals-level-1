@@ -12,6 +12,7 @@ Build a banking program that works with one account at a time. The user can crea
 - Validate user input.
 - Input is a sequence of menu choices, names, and amounts typed at the prompts.
 - Output is the exact menu, prompts, and messages shown in this problem.
+- Prompt with `Enter choice: ` for every menu selection, `Enter name: ` and `Enter initial deposit: ` when creating an account, and `Enter amount: ` before each deposit or withdrawal.
 - Deposit, withdraw, and display print `No account created yet.` when no account exists.
 - Reject an amount that is not a number or is less than or equal to zero with `Invalid amount.`, and reject a withdrawal larger than the balance with `Insufficient balance.`
 
@@ -60,10 +61,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `2`, `5` | `No account created yet.`<br>`Goodbye!` | Edge case |
-| `1`, `Ben`, `-5`, `5` | `Invalid amount.`<br>`Goodbye!` | Boundary case |
-| `1`, `Ben`, `100`, `3`, `150`, `4`, `5` | `Account created.`<br>`Insufficient balance.`<br>`Name: Ben`<br>`Balance: 100.00`<br>`Goodbye!` | Edge case |
-| `9`, `5` | `Invalid choice.`<br>`Goodbye!` | Edge case |
+| `2`, `5` | --- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 2<br>No account created yet.<br>--- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Edge case |
+| `1`, `Ben`, `-5`, `5` | --- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 1<br>Enter name: Ben<br>Enter initial deposit: -5<br>Invalid amount.<br>--- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Boundary case |
+| `1`, `Ben`, `100`, `3`, `150`, `4`, `5` | --- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 1<br>Enter name: Ben<br>Enter initial deposit: 100<br>Account created.<br>--- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 3<br>Enter amount: 150<br>Insufficient balance.<br>--- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 4<br>Name: Ben<br>Balance: 100.00<br>--- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Edge case |
+| `9`, `5` | --- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 9<br>Invalid choice.<br>--- Banking Menu ---<br>1. Create Account<br>2. Deposit<br>3. Withdraw<br>4. Display Account<br>5. Exit<br>Enter choice: 5<br>Goodbye! | Edge case |
 
 ## Constraints
 

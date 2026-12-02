@@ -6,18 +6,17 @@ Read a line of text and then a second line containing a pattern. Report the zero
 
 ## Requirements
 
-- Print the zero-based index of the first occurrence of the pattern in the text, or `Not found` if it never occurs.
-- The input is two lines: the text on the first line and the pattern on the second line.
-- The output is a single line containing either a whole number or the exact words `Not found`.
+- Prompt with exactly `Enter a line of text: ` and read the text line; then prompt with exactly `Enter the word to find: ` and read the pattern line.
+- Print exactly `Found at index I.`, where I is the zero-based index of the first occurrence of the pattern; if it never occurs, print exactly `Not found.`.
 - Search by comparing characters with nested loops rather than using a built-in substring-search shortcut; an empty pattern is found at position 0.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-hello
-lo
-3
+Enter a line of text: hello
+Enter the word to find: lo
+Found at index 3.
 ```
 
 ## Additional Examples
@@ -26,11 +25,11 @@ Here `<br>` separates the two input lines and `(empty line)` marks a line with n
 
 | Input | Expected Output | Description |
 |---|---|---|
-| banana<br>ana | 1 | Normal case |
-| hello<br>z | Not found | Normal case |
-| abc<br>(empty line) | 0 | Boundary case |
-| (empty line)<br>a | Not found | Edge case |
-| aaaa<br>aa | 0 | Normal case |
+| banana<br>ana | Enter a line of text: banana<br>Enter the word to find: ana<br>Found at index 1. | Normal case |
+| hello<br>z | Enter a line of text: hello<br>Enter the word to find: z<br>Not found. | Normal case |
+| abc<br>(empty line) | Enter a line of text: abc<br>Enter the word to find: <br>Found at index 0. | Boundary case |
+| (empty line)<br>a | Enter a line of text: <br>Enter the word to find: a<br>Not found. | Edge case |
+| aaaa<br>aa | Enter a line of text: aaaa<br>Enter the word to find: aa<br>Found at index 0. | Normal case |
 
 ## Constraints
 

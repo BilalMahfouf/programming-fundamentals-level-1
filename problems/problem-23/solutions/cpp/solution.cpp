@@ -5,15 +5,16 @@ int sum_proper_divisors(int number);
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
     if (sum_proper_divisors(number) == number)
     {
-        std::cout << "Perfect\n";
+        std::cout << "The number is perfect.\n";
     }
     else
     {
-        std::cout << "Not a perfect number\n";
+        std::cout << "The number is not perfect.\n";
     }
 
     return 0;

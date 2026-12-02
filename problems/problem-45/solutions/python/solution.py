@@ -17,5 +17,9 @@ def count_words(text):
     return word_count
 
 
-line = input()
-print(count_words(line))
+line = input("Enter a line of text: ")
+word_count = count_words(line)
+if word_count == 1:
+    print("The string has 1 word.")
+else:
+    print(f"The string has {word_count} words.")

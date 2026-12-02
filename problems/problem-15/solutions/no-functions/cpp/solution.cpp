@@ -44,7 +44,7 @@ int main()
 
         if (numeric && token[0] != '-' && value > 0)
         {
-            std::cout << value << '\n';
+            std::cout << "The positive integer is " << value << ".\n";
             break;
         }
     }

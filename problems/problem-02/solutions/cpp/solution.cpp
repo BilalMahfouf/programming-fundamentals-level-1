@@ -3,14 +3,15 @@
 int main()
 {
     int number;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
     if (number > 0) {
-        std::cout << "Positive" << std::endl;
+        std::cout << "The number is positive.\n";
     } else if (number < 0) {
-        std::cout << "Negative" << std::endl;
+        std::cout << "The number is negative.\n";
     } else {
-        std::cout << "Zero" << std::endl;
+        std::cout << "The number is zero.\n";
     }
 
     return 0;

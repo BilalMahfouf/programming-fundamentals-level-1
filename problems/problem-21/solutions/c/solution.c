@@ -6,10 +6,13 @@ int main(void)
 {
     int count;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &count) != 1) {
         return 1;
     }
 
+    printf("The first %d Fibonacci terms are:\n", count);
     print_fibonacci(count);
     return 0;
 }

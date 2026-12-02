@@ -8,14 +8,16 @@ int main(void)
 {
     int number;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &number) != 1) {
         return 1;
     }
 
     if (digit_power_sum(number, count_digits(number)) == number) {
-        printf("Armstrong\n");
+        printf("The number is an Armstrong number.\n");
     } else {
-        printf("Not an Armstrong number\n");
+        printf("The number is not an Armstrong number.\n");
     }
 
     return 0;

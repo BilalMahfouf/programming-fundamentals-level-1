@@ -7,6 +7,8 @@ int read_values(int values[], int count)
     int index;
 
     for (index = 0; index < count; index++) {
+        printf("Enter value %d: ", index + 1);
+        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -41,6 +43,8 @@ int main(void)
     int values[CAPACITY];
     int second_largest = 0;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &count) != 1) {
         return 1;
     }
@@ -52,9 +56,9 @@ int main(void)
     }
 
     if (find_second_largest_distinct(values, count, &second_largest)) {
-        printf("%d\n", second_largest);
+        printf("The second-largest element is %d.\n", second_largest);
     } else {
-        printf("Not enough distinct values\n");
+        printf("Not enough distinct values.\n");
     }
 
     return 0;

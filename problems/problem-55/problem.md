@@ -28,10 +28,10 @@ Password must contain a digit.
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `Password1` | `Valid password.` | Normal case |
-| `ABCDEFGH` | `Password must contain a lowercase letter.`<br>`Password must contain a digit.` | Edge case |
-| `abcdef1` | `Password must be at least 8 characters long.`<br>`Password must contain an uppercase letter.` | Boundary case |
-| `Ab1!xyz9` | `Valid password.` | Normal case |
+| `Password1` | Enter password: Password1<br>Valid password. | Normal case |
+| `ABCDEFGH` | Enter password: ABCDEFGH<br>Password must contain a lowercase letter.<br>Password must contain a digit. | Edge case |
+| `abcdef1` | Enter password: abcdef1<br>Password must be at least 8 characters long.<br>Password must contain an uppercase letter. | Boundary case |
+| `Ab1!xyz9` | Enter password: Ab1!xyz9<br>Valid password. | Normal case |
 
 ## Constraints
 

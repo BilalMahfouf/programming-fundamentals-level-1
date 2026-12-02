@@ -9,6 +9,7 @@ int main()
     int even_sum = 0;
     int odd_sum = 0;
 
+    std::cout << "Enter a number: ";
     std::cin >> number;
     sum_digits_by_parity(number, even_sum, odd_sum);
 

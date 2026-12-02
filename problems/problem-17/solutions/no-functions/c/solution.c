@@ -7,6 +7,8 @@ int main(void)
     long long reversed = 0;
     int negative;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }
@@ -19,6 +21,6 @@ int main(void)
         magnitude /= 10;
     }
 
-    printf("%lld\n", negative ? -reversed : reversed);
+    printf("The reversed number is %lld.\n", negative ? -reversed : reversed);
     return 0;
 }

@@ -19,7 +19,7 @@ def count_letters(text):
     return vowels, consonants
 
 
-line = input()
+line = input("Enter a line of text: ")
 vowel_count, consonant_count = count_letters(line)
 print("Vowels:", vowel_count)
 print("Consonants:", consonant_count)

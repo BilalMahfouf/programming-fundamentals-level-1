@@ -35,18 +35,30 @@ int main()
 {
     std::string line;
     std::string pattern;
+
+    std::cout << "Enter a line of text: ";
     std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
+
+    std::cout << "Enter the word to find: ";
     std::getline(std::cin, pattern);
+    if (!pattern.empty() && pattern.back() == '\r')
+    {
+        pattern.pop_back();
+    }
 
     int index = find_pattern(line, pattern);
 
     if (index == -1)
     {
-        std::cout << "Not found" << std::endl;
+        std::cout << "Not found." << std::endl;
     }
     else
     {
-        std::cout << index << std::endl;
+        std::cout << "Found at index " << index << "." << std::endl;
     }
 
     return 0;

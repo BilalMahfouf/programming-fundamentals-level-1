@@ -39,21 +39,25 @@ int main(void)
     char pattern[512];
     int index;
 
+    printf("Enter a line of text: ");
+    fflush(stdout);
     fgets(line, sizeof(line), stdin);
-    line[strcspn(line, "\n")] = '\0';
+    line[strcspn(line, "\r\n")] = '\0';
 
+    printf("Enter the word to find: ");
+    fflush(stdout);
     fgets(pattern, sizeof(pattern), stdin);
-    pattern[strcspn(pattern, "\n")] = '\0';
+    pattern[strcspn(pattern, "\r\n")] = '\0';
 
     index = find_pattern(line, pattern);
 
     if (index == -1)
     {
-        printf("Not found\n");
+        printf("Not found.\n");
     }
     else
     {
-        printf("%d\n", index);
+        printf("Found at index %d.\n", index);
     }
 
     return 0;

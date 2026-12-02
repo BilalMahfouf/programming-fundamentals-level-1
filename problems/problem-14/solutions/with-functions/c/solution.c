@@ -6,11 +6,13 @@ int main(void)
 {
     int limit;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &limit) != 1) {
         return 1;
     }
 
-    printf("%lld\n", factorial_of(limit));
+    printf("The factorial is %lld.\n", factorial_of(limit));
     return 0;
 }
 

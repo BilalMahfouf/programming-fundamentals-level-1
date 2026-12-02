@@ -6,16 +6,17 @@ The Fibonacci sequence starts with 0 and 1, and each following term is the sum o
 
 ## Requirements
 
-- Print the first N Fibonacci terms in order, separated by single spaces, on one line.
-- Read one integer N from input: the number of terms to print.
-- Output exactly N terms, beginning with 0 and then 1, with no extra text.
-- N is always at least 1; print nothing after the final term except the normal line ending.
+- Prompt with `Enter the count: ` and read one integer N: the number of terms to print.
+- Print `The first N Fibonacci terms are:` on the first line, then the N terms separated by single spaces on the next line.
+- Output exactly N terms, beginning with 0 and then 1.
+- N is always at least 1.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-5
+Enter the count: 5
+The first 5 Fibonacci terms are:
 0 1 1 2 3
 ```
 
@@ -23,10 +24,10 @@ The Fibonacci sequence starts with 0 and 1, and each following term is the sum o
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 7 | 0 1 1 2 3 5 8 | Normal case |
-| 10 | 0 1 1 2 3 5 8 13 21 34 | Normal case |
-| 1 | 0 | Boundary case (one term) |
-| 2 | 0 1 | Edge case (first two terms) |
+| 7 | Enter the count: 7<br>The first 7 Fibonacci terms are:<br>0 1 1 2 3 5 8 | Normal case |
+| 10 | Enter the count: 10<br>The first 10 Fibonacci terms are:<br>0 1 1 2 3 5 8 13 21 34 | Normal case |
+| 1 | Enter the count: 1<br>The first 1 Fibonacci terms are:<br>0 | Boundary case (one term) |
+| 2 | Enter the count: 2<br>The first 2 Fibonacci terms are:<br>0 1 | Edge case (first two terms) |
 
 ## Constraints
 

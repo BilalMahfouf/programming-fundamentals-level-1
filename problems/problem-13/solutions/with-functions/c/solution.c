@@ -6,10 +6,13 @@ int main(void)
 {
     int value;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &value) != 1) {
         return 1;
     }
 
+    printf("The multiplication table for %d is:\n", value);
     print_multiplication_table(value);
     return 0;
 }

@@ -48,10 +48,10 @@ Score: 2/3
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `C`, `C`, `D` | `Correct!`<br>`Correct!`<br>`Correct!`<br>`Score: 3/3` | Normal case |
-| `A`, `A`, `A` | `Wrong!`<br>`Wrong!`<br>`Wrong!`<br>`Score: 0/3` | Edge case |
-| `E`, `C`, `C`, `D` | `Invalid answer.`<br>`Correct!`<br>`Correct!`<br>`Correct!`<br>`Score: 3/3` | Edge case |
-| `c`, `C`, `b`, `C`, `D` | `Invalid answer.`<br>`Correct!`<br>`Invalid answer.`<br>`Correct!`<br>`Wrong!`<br>`Score: 2/3` | Boundary case |
+| `C`, `C`, `D` | Question 1: What is 7 + 5?<br>A. 10<br>B. 11<br>C. 12<br>D. 13<br>Enter answer (A/B/C/D): C<br>Correct!<br>Question 2: How many days are in a week?<br>A. 5<br>B. 6<br>C. 7<br>D. 8<br>Enter answer (A/B/C/D): C<br>Correct!<br>Question 3: What is the capital of France?<br>A. Berlin<br>B. Madrid<br>C. London<br>D. Paris<br>Enter answer (A/B/C/D): D<br>Correct!<br>Score: 3/3 | Normal case |
+| `A`, `A`, `A` | Question 1: What is 7 + 5?<br>A. 10<br>B. 11<br>C. 12<br>D. 13<br>Enter answer (A/B/C/D): A<br>Wrong!<br>Question 2: How many days are in a week?<br>A. 5<br>B. 6<br>C. 7<br>D. 8<br>Enter answer (A/B/C/D): A<br>Wrong!<br>Question 3: What is the capital of France?<br>A. Berlin<br>B. Madrid<br>C. London<br>D. Paris<br>Enter answer (A/B/C/D): A<br>Wrong!<br>Score: 0/3 | Edge case |
+| `E`, `C`, `C`, `D` | Question 1: What is 7 + 5?<br>A. 10<br>B. 11<br>C. 12<br>D. 13<br>Enter answer (A/B/C/D): E<br>Invalid answer.<br>Enter answer (A/B/C/D): C<br>Correct!<br>Question 2: How many days are in a week?<br>A. 5<br>B. 6<br>C. 7<br>D. 8<br>Enter answer (A/B/C/D): C<br>Correct!<br>Question 3: What is the capital of France?<br>A. Berlin<br>B. Madrid<br>C. London<br>D. Paris<br>Enter answer (A/B/C/D): D<br>Correct!<br>Score: 3/3 | Edge case |
+| `c`, `C`, `b`, `C`, `D` | Question 1: What is 7 + 5?<br>A. 10<br>B. 11<br>C. 12<br>D. 13<br>Enter answer (A/B/C/D): c<br>Invalid answer.<br>Enter answer (A/B/C/D): C<br>Correct!<br>Question 2: How many days are in a week?<br>A. 5<br>B. 6<br>C. 7<br>D. 8<br>Enter answer (A/B/C/D): b<br>Invalid answer.<br>Enter answer (A/B/C/D): C<br>Correct!<br>Question 3: What is the capital of France?<br>A. Berlin<br>B. Madrid<br>C. London<br>D. Paris<br>Enter answer (A/B/C/D): D<br>Correct!<br>Score: 3/3 | Boundary case |
 
 ## Constraints
 

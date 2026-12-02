@@ -6,20 +6,20 @@ Read a count N, then read N whole numbers. Find the smallest and the largest of 
 
 ## Requirements
 
+- Before reading the count, print exactly `Enter the count: `; before each of the N values, print exactly `Enter value 1: `, `Enter value 2: `, and so on up to `Enter value N: `.
 - Print exactly `Minimum: X` on the first line, where X is the smallest value, and exactly `Maximum: Y` on the second line, where Y is the largest value.
 - The input starts with a whole number N, followed by N whole numbers, each on its own line.
-- The output is exactly two lines, one for the minimum and one for the maximum.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-5
-3
--1
-7
-0
-2
+Enter the count: 5
+Enter value 1: 3
+Enter value 2: -1
+Enter value 3: 7
+Enter value 4: 0
+Enter value 5: 2
 Minimum: -1
 Maximum: 7
 ```
@@ -28,10 +28,10 @@ Maximum: 7
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 1<br>42 | Minimum: 42<br>Maximum: 42 | Boundary case |
-| 4<br>-5<br>-2<br>-9<br>-3 | Minimum: -9<br>Maximum: -2 | Normal case |
-| 3<br>0<br>0<br>0 | Minimum: 0<br>Maximum: 0 | Edge case |
-| 4<br>-1000<br>1000<br>0<br>500 | Minimum: -1000<br>Maximum: 1000 | Boundary case |
+| 1<br>42 | Enter the count: 1<br>Enter value 1: 42<br>Minimum: 42<br>Maximum: 42 | Boundary case |
+| 4<br>-5<br>-2<br>-9<br>-3 | Enter the count: 4<br>Enter value 1: -5<br>Enter value 2: -2<br>Enter value 3: -9<br>Enter value 4: -3<br>Minimum: -9<br>Maximum: -2 | Normal case |
+| 3<br>0<br>0<br>0 | Enter the count: 3<br>Enter value 1: 0<br>Enter value 2: 0<br>Enter value 3: 0<br>Minimum: 0<br>Maximum: 0 | Edge case |
+| 4<br>-1000<br>1000<br>0<br>500 | Enter the count: 4<br>Enter value 1: -1000<br>Enter value 2: 1000<br>Enter value 3: 0<br>Enter value 4: 500<br>Minimum: -1000<br>Maximum: 1000 | Boundary case |
 
 ## Constraints
 

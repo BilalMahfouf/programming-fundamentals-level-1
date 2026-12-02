@@ -5,6 +5,8 @@ int main(void)
     long long value;
     int digits = 0;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }
@@ -18,6 +20,6 @@ int main(void)
         value /= 10;
     } while (value > 0);
 
-    printf("%d\n", digits);
+    printf("The number has %d digits.\n", digits);
     return 0;
 }

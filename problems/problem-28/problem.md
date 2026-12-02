@@ -6,17 +6,18 @@ Write a program that lists all prime numbers inside an inclusive range. A prime 
 
 ## Requirements
 
-- Print every prime number from start to end, including both ends, one per line in increasing order.
-- Read two integers from input: start on the first line and end on the second line.
+- Prompt with `Enter the start: ` and read the start, then prompt with `Enter the end: ` and read the end.
+- Print `The prime numbers in the range are:` on its own line, then every prime number from start to end, including both ends, one per line in increasing order.
 - Reuse the `is_prime(n)` helper introduced in Problem 19 with the same name and behavior: it tells whether n is a prime number.
-- If the range has no primes, produce no output at all.
+- If the range has no primes, only the intro line is printed.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-10
-20
+Enter the start: 10
+Enter the end: 20
+The prime numbers in the range are:
 11
 13
 17
@@ -27,11 +28,11 @@ Write a program that lists all prime numbers inside an inclusive range. A prime 
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 1<br>10 | 2<br>3<br>5<br>7 | Normal case |
-| -5<br>5 | 2<br>3<br>5 | Boundary case (negative start) |
-| 2<br>2 | 2 | Edge case (single-value range) |
-| 14<br>16 | No output | Edge case (no primes) |
-| 100<br>110 | 101<br>103<br>107<br>109 | Normal case |
+| 1<br>10 | Enter the start: 1<br>Enter the end: 10<br>The prime numbers in the range are:<br>2<br>3<br>5<br>7 | Normal case |
+| -5<br>5 | Enter the start: -5<br>Enter the end: 5<br>The prime numbers in the range are:<br>2<br>3<br>5 | Boundary case (negative start) |
+| 2<br>2 | Enter the start: 2<br>Enter the end: 2<br>The prime numbers in the range are:<br>2 | Edge case (single-value range) |
+| 14<br>16 | Enter the start: 14<br>Enter the end: 16<br>The prime numbers in the range are: | Edge case (no primes) |
+| 100<br>110 | Enter the start: 100<br>Enter the end: 110<br>The prime numbers in the range are:<br>101<br>103<br>107<br>109 | Normal case |
 
 ## Constraints
 

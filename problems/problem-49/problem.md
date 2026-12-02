@@ -6,16 +6,15 @@ Read one line of text and analyze its words. Report the number of words, the len
 
 ## Requirements
 
-- Print three lines giving the word count, the longest word length, and the average word length.
-- The input is one line of text.
-- The output is three lines: `Words: X`, `Longest word length: Y`, and `Average word length: Z`, where Z has exactly one digit after the decimal point.
+- Prompt with exactly `Enter a line of text: `, then read one line of text.
+- Print exactly three lines: `Words: X`, `Longest word length: Y`, and `Average word length: Z`, where Z has exactly one digit after the decimal point.
 - A word is a maximal run of non-whitespace characters; for an empty line, print 0 words, a longest length of 0, and an average of 0.0.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-hello world
+Enter a line of text: hello world
 Words: 2
 Longest word length: 5
 Average word length: 5.0
@@ -27,11 +26,11 @@ Here `·` marks a space and `(empty line)` marks a line with no characters.
 
 | Input | Expected Output | Description |
 |---|---|---|
-| a bb ccc | Words: 3<br>Longest word length: 3<br>Average word length: 2.0 | Normal case |
-| (empty line) | Words: 0<br>Longest word length: 0<br>Average word length: 0.0 | Boundary case |
-| ··· | Words: 0<br>Longest word length: 0<br>Average word length: 0.0 | Edge case |
-| one··two | Words: 2<br>Longest word length: 3<br>Average word length: 3.0 | Normal case |
-| x | Words: 1<br>Longest word length: 1<br>Average word length: 1.0 | Boundary case |
+| a bb ccc | Enter a line of text: a bb ccc<br>Words: 3<br>Longest word length: 3<br>Average word length: 2.0 | Normal case |
+| (empty line) | Enter a line of text: <br>Words: 0<br>Longest word length: 0<br>Average word length: 0.0 | Boundary case |
+| ··· | Enter a line of text: ···<br>Words: 0<br>Longest word length: 0<br>Average word length: 0.0 | Edge case |
+| one··two | Enter a line of text: one··two<br>Words: 2<br>Longest word length: 3<br>Average word length: 3.0 | Normal case |
+| x | Enter a line of text: x<br>Words: 1<br>Longest word length: 1<br>Average word length: 1.0 | Boundary case |
 
 ## Constraints
 

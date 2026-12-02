@@ -11,5 +11,5 @@ def largest_digit(number):
     return largest
 
 
-number = int(input())
-print(largest_digit(number))
+number = int(input("Enter a number: "))
+print(f"The largest digit is {largest_digit(number)}.")

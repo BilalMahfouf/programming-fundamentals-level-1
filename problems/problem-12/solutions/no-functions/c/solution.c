@@ -6,6 +6,8 @@ int main(void)
     int number;
     long long total = 0;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &limit) != 1) {
         return 1;
     }
@@ -14,6 +16,6 @@ int main(void)
         total += number;
     }
 
-    printf("%lld\n", total);
+    printf("The sum is %lld.\n", total);
     return 0;
 }

@@ -6,11 +6,13 @@ int main(void)
 {
     long long value;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }
 
-    printf("%lld\n", reverse_number(value));
+    printf("The reversed number is %lld.\n", reverse_number(value));
     return 0;
 }
 

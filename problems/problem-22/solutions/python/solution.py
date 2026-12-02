@@ -22,8 +22,8 @@ def digit_power_sum(number, power):
     return total
 
 
-number = int(input())
+number = int(input("Enter a number: "))
 if digit_power_sum(number, count_digits(number)) == number:
-    print("Armstrong")
+    print("The number is an Armstrong number.")
 else:
-    print("Not an Armstrong number")
+    print("The number is not an Armstrong number.")

@@ -1,7 +1,7 @@
 def read_values(count):
     values = []
-    for _ in range(count):
-        values.append(int(input()))
+    for index in range(count):
+        values.append(int(input(f"Enter value {index + 1}: ")))
     return values
 
 
@@ -22,8 +22,9 @@ def print_values(values):
     print()
 
 
-first_count = int(input())
+first_count = int(input("Enter the count: "))
 first = read_values(first_count)
-second_count = int(input())
+second_count = int(input("Enter the second count: "))
 second = read_values(second_count)
+print("The merged array is:")
 print_values(merge_arrays(first, second))

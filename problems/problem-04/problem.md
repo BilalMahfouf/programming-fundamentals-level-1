@@ -6,27 +6,27 @@ Read one whole number representing a year. Decide whether it is a leap year. A y
 
 ## Requirements
 
-- Print exactly `Leap year` or `Not a leap year`.
+- Prompt with `Enter a year: ` before reading the whole number year.
+- Print exactly `The year is a leap year.` for a leap year and exactly `The year is not a leap year.` otherwise.
 - The input is a single whole number year on one line.
-- The output is a single phrase on one line.
 - Apply the calendar rule stated above, including the century-year exception.
 
 ## Example Execution
 
 ```text
-2024
-Leap year
+Enter a year: 2024
+The year is a leap year.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 2023 | Not a leap year | Normal case |
-| 2000 | Leap year | Boundary case with a century divisible by 400 |
-| 1900 | Not a leap year | Edge case with a century not divisible by 400 |
-| 4 | Leap year | Boundary case with the smallest leap year |
-| 1 | Not a leap year | Edge case with the smallest valid year |
+| 2023 | Enter a year: 2023<br>The year is not a leap year. | Normal case |
+| 2000 | Enter a year: 2000<br>The year is a leap year. | Boundary case with a century divisible by 400 |
+| 1900 | Enter a year: 1900<br>The year is not a leap year. | Edge case with a century not divisible by 400 |
+| 4 | Enter a year: 4<br>The year is a leap year. | Boundary case with the smallest leap year |
+| 1 | Enter a year: 1<br>The year is not a leap year. | Edge case with the smallest valid year |
 
 ## Constraints
 

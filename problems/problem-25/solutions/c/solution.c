@@ -7,11 +7,13 @@ int main(void)
 {
     long long number;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &number) != 1) {
         return 1;
     }
 
-    printf("%d\n", largest_digit(number));
+    printf("The largest digit is %d.\n", largest_digit(number));
     return 0;
 }
 

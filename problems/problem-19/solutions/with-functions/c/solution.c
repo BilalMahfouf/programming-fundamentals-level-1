@@ -6,14 +6,16 @@ int main(void)
 {
     int value;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &value) != 1) {
         return 1;
     }
 
     if (is_prime(value)) {
-        printf("Prime\n");
+        printf("The number is prime.\n");
     } else {
-        printf("Not a prime\n");
+        printf("The number is not prime.\n");
     }
 
     return 0;

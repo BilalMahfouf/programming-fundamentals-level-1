@@ -1,4 +1,4 @@
-number = int(input())
+number = int(input("Enter a number: "))
 
 if number < 0:
     number = -number
@@ -11,4 +11,4 @@ else:
         digit_count = digit_count + 1
         number = number // 10
 
-print(digit_count)
+print(f"The number has {digit_count} digits.")

@@ -7,6 +7,7 @@ int main(void)
 
     while (!valid) {
         printf("Enter a positive integer: ");
+        fflush(stdout);
 
         int result = scanf("%d", &value);
         int ch;
@@ -34,6 +35,6 @@ int main(void)
         }
     }
 
-    printf("%d\n", value);
+    printf("The positive integer is %d.\n", value);
     return 0;
 }

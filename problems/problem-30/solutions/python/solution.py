@@ -26,10 +26,8 @@ def report_guess(guess, secret):
 secret = random.randint(1, 100)
 attempts = 0
 
-while True:
-    line = sys.stdin.readline()
-    if line == "":
-        break
+for line in sys.stdin:
+    print("Enter your guess: ", end="", flush=True)
     attempts += 1
 
     guess = parse_guess(line)

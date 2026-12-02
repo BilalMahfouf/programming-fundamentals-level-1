@@ -7,6 +7,7 @@ std::vector<int> read_values(int count)
 
     for (int index = 0; index < count; index++) {
         int value;
+        std::cout << "Enter value " << (index + 1) << ": ";
         std::cin >> value;
         values.push_back(value);
     }
@@ -41,13 +42,16 @@ void print_values(const std::vector<int>& values)
 int main()
 {
     int first_count;
+    std::cout << "Enter the count: ";
     std::cin >> first_count;
     std::vector<int> first = read_values(first_count);
 
     int second_count;
+    std::cout << "Enter the second count: ";
     std::cin >> second_count;
     std::vector<int> second = read_values(second_count);
 
+    std::cout << "The merged array is:\n";
     print_values(merge_arrays(first, second));
 
     return 0;

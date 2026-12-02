@@ -6,14 +6,16 @@ int main(void)
 {
     long long value;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }
 
     if (is_palindrome(value)) {
-        printf("Palindrome\n");
+        printf("The number is a palindrome.\n");
     } else {
-        printf("Not a palindrome\n");
+        printf("The number is not a palindrome.\n");
     }
 
     return 0;

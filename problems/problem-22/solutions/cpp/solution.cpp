@@ -7,15 +7,16 @@ int digit_power_sum(int number, int power);
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
     if (digit_power_sum(number, count_digits(number)) == number)
     {
-        std::cout << "Armstrong\n";
+        std::cout << "The number is an Armstrong number.\n";
     }
     else
     {
-        std::cout << "Not an Armstrong number\n";
+        std::cout << "The number is not an Armstrong number.\n";
     }
 
     return 0;

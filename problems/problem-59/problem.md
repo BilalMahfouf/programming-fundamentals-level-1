@@ -12,6 +12,7 @@ Build a contact book that stores names paired with phone numbers. The user can a
 - Validate user input.
 - Input is a sequence of menu choices, names, and phone numbers typed at the prompts.
 - Output is the exact menu, prompts, and messages shown in this problem.
+- Prompt with `Enter choice: ` for every menu selection, `Enter name: ` for each name, and `Enter phone: ` for each phone number.
 - Search for a name that is not stored prints `Contact not found.`, and listing with no saved contacts prints `No contacts saved.`
 
 ## Example Execution
@@ -64,10 +65,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `3`, `4` | `No contacts saved.`<br>`Goodbye!` | Edge case |
-| `2`, `Dan`, `4` | `Enter name: `<br>`Contact not found.`<br>`Goodbye!` | Edge case |
-| `1`, `Eve`, `111`, `2`, `eve`, `4` | `Contact added.`<br>`Contact not found.`<br>`Goodbye!` | Boundary case |
-| `9`, `4` | `Invalid choice.`<br>`Goodbye!` | Edge case |
+| `3`, `4` | --- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 3<br>No contacts saved.<br>--- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `2`, `Dan`, `4` | --- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 2<br>Enter name: Dan<br>Contact not found.<br>--- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `1`, `Eve`, `111`, `2`, `eve`, `4` | --- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 1<br>Enter name: Eve<br>Enter phone: 111<br>Contact added.<br>--- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 2<br>Enter name: eve<br>Contact not found.<br>--- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Boundary case |
+| `9`, `4` | --- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 9<br>Invalid choice.<br>--- Contact Menu ---<br>1. Add Contact<br>2. Search Contact<br>3. List Contacts<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
 
 ## Constraints
 

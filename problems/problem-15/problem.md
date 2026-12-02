@@ -6,30 +6,29 @@ Write a program that asks the user for a positive integer and keeps asking until
 
 ## Requirements
 
-- Keep prompting until the user enters a valid positive integer, then output that validated integer on its own line.
-- The input is a sequence of tokens or lines typed by a user, which may include invalid entries before a valid one.
-- The output contains only the validated integer on its own line, with no labels or extra text. Prompts are optional and are not shown in the examples.
-- Reject non-numeric input, zero, and negative values, and ask again after each rejection.
+- Prompt with `Enter a positive integer: ` before every read, including each retry after an invalid entry.
+- Reject non-numeric input, zero, and negative values, and prompt again after each rejection.
+- Print the validated value as `The positive integer is <value>.`, replacing `<value>` with the accepted integer.
 
 ## Example Execution
 
 ```text
-abc
-0
--5
-8
-8
+Enter a positive integer: abc
+Enter a positive integer: 0
+Enter a positive integer: -5
+Enter a positive integer: 8
+The positive integer is 8.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| abc<br>12 | 12 | Normal case — non-numeric input first |
-| 0<br>-7<br>3 | 3 | Boundary case — zero and a negative value rejected |
-| -1<br>-2<br>1 | 1 | Edge case — smallest accepted value |
-| 2.5<br>abc<br>25 | 25 | Edge case — decimal text is not an integer and is rejected |
-| 100 | 100 | Normal case — valid on the first try |
+| abc<br>12 | Enter a positive integer: abc<br>Enter a positive integer: 12<br>The positive integer is 12. | Normal case — non-numeric input first |
+| 0<br>-7<br>3 | Enter a positive integer: 0<br>Enter a positive integer: -7<br>Enter a positive integer: 3<br>The positive integer is 3. | Boundary case — zero and a negative value rejected |
+| -1<br>-2<br>1 | Enter a positive integer: -1<br>Enter a positive integer: -2<br>Enter a positive integer: 1<br>The positive integer is 1. | Edge case — smallest accepted value |
+| 2.5<br>abc<br>25 | Enter a positive integer: 2.5<br>Enter a positive integer: abc<br>Enter a positive integer: 25<br>The positive integer is 25. | Edge case — decimal text is not an integer and is rejected |
+| 100 | Enter a positive integer: 100<br>The positive integer is 100. | Normal case — valid on the first try |
 
 ## Constraints
 

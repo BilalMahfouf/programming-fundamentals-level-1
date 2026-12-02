@@ -8,11 +8,20 @@ int main(void)
     long long number;
     int digit;
 
-    if (scanf("%lld %d", &number, &digit) != 2) {
+    printf("Enter a number: ");
+    fflush(stdout);
+    if (scanf("%lld", &number) != 1) {
         return 1;
     }
 
-    printf("%d\n", count_digit_occurrences(number, digit));
+    printf("Enter the digit to count: ");
+    fflush(stdout);
+    if (scanf("%d", &digit) != 1) {
+        return 1;
+    }
+
+    printf("The digit %d appears %d times.\n", digit,
+           count_digit_occurrences(number, digit));
     return 0;
 }
 

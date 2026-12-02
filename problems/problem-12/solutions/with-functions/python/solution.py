@@ -5,5 +5,5 @@ def sum_to_limit(limit):
     return total
 
 
-limit = int(input())
-print(sum_to_limit(limit))
+limit = int(input("Enter the count: "))
+print(f"The sum is {sum_to_limit(limit)}.")

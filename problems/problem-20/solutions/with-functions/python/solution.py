@@ -12,6 +12,6 @@ def gcd(a, b):
     return greatest_common_divisor
 
 
-first = int(input())
-second = int(input())
-print(gcd(first, second))
+first = int(input("Enter the first number: "))
+second = int(input("Enter the second number: "))
+print(f"The GCD is {gcd(first, second)}.")

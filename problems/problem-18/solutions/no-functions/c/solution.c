@@ -7,6 +7,8 @@ int main(void)
     long long reversed = 0;
     long long original;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }
@@ -20,9 +22,9 @@ int main(void)
     }
 
     if (reversed == original) {
-        printf("Palindrome\n");
+        printf("The number is a palindrome.\n");
     } else {
-        printf("Not a palindrome\n");
+        printf("The number is not a palindrome.\n");
     }
 
     return 0;

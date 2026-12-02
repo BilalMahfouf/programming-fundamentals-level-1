@@ -13,22 +13,23 @@ Read the statement once for the story, then again for the exact task. Restate it
 in your own words. If you cannot say what the program must do in one sentence,
 you are not ready to code.
 
-*Example:* "Given one whole number, output the word `even` if it is divisible by
-two, otherwise output `odd`."
+*Example:* "Given one whole number, print `The number is even.` if it is divisible
+by two, otherwise print `The number is odd.`"
 
 ### 2. Identify inputs
 
 List every value the program receives, its type, and where it comes from (usually
 standard input).
 
-*Example:* one integer, `n`, read from the user.
+*Example:* one integer, `n`, read from the user after the prompt `Enter a number: `.
 
 ### 3. Identify expected outputs
 
 Describe exactly what must be printed, including spelling, punctuation, and
 case. Output format is often where beginners lose marks.
 
-*Example:* the single line `even` or the single line `odd`, in lowercase.
+*Example:* the single line `The number is even.` or `The number is odd.`,
+including the prompt `Enter a number: ` shown before the typed value.
 
 ### 4. Identify constraints
 
@@ -52,11 +53,12 @@ Pseudocode is language-neutral step-by-step text. It exposes logic flaws while
 they are still cheap to fix.
 
 ```text
+PRINT "Enter a number: " (no newline)
 READ n
 IF n % 2 == 0 THEN
-    PRINT "even"
+    PRINT "The number is even."
 ELSE
-    PRINT "odd"
+    PRINT "The number is odd."
 END IF
 ```
 
@@ -66,11 +68,11 @@ Now translate the pseudocode into your chosen language. Keep names meaningful an
 follow the style in `coding-guidelines.md`.
 
 ```python
-n = int(input())
+n = int(input("Enter a number: "))
 if n % 2 == 0:
-    print("even")
+    print("The number is even.")
 else:
-    print("odd")
+    print("The number is odd.")
 ```
 
 ### 8. Test normal, boundary, and invalid cases
@@ -87,10 +89,10 @@ Here is a small test-case table for Even or Odd:
 
 | Case | Input | Expected output | Why test it |
 |------|-------|-----------------|-------------|
-| Normal even | `4` | `even` | Typical even value |
-| Normal odd | `7` | `odd` | Typical odd value |
-| Boundary | `0` | `even` | Smallest non-negative value |
-| Boundary | `1` | `odd` | Smallest odd value |
+| Normal even | `4` | `Enter a number: 4`<br>`The number is even.` | Typical even value |
+| Normal odd | `7` | `Enter a number: 7`<br>`The number is odd.` | Typical odd value |
+| Boundary | `0` | `Enter a number: 0`<br>`The number is even.` | Smallest non-negative value |
+| Boundary | `1` | `Enter a number: 1`<br>`The number is odd.` | Smallest odd value |
 | Invalid | `abc` | graceful message or error | Non-numeric input |
 
 ### 9. Review the code

@@ -34,7 +34,12 @@ int main()
     int digits = 0;
     int spaces = 0;
 
+    std::cout << "Enter a line of text: ";
     std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
     analyze_text(line, uppercase, lowercase, digits, spaces);
 
     std::cout << "Uppercase: " << uppercase << std::endl;

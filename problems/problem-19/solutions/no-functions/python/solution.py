@@ -1,4 +1,4 @@
-number = int(input())
+number = int(input("Enter a number: "))
 
 is_prime_number = True
 if number <= 1:
@@ -12,6 +12,6 @@ else:
         divisor = divisor + 1
 
 if is_prime_number:
-    print("Prime")
+    print("The number is prime.")
 else:
-    print("Not a prime")
+    print("The number is not prime.")

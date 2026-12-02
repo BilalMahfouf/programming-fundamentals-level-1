@@ -6,27 +6,26 @@ Write a program that reads an integer and checks whether it is prime. A prime nu
 
 ## Requirements
 
-- Output `Prime` if the number is greater than 1 and has no divisors other than 1 and itself, otherwise output `Not a prime`.
-- The input is a single integer, which may be zero or negative.
-- The output is exactly one of those two text strings on its own line, with no other text.
+- Prompt with `Enter a number: ` and read a single integer, which may be zero or negative.
 - Treat 1, zero, and all negative values as not prime.
+- Print `The number is prime.` if the number is greater than 1 and has no divisors other than 1 and itself, otherwise print `The number is not prime.`
 
 ## Example Execution
 
 ```text
-7
-Prime
+Enter a number: 7
+The number is prime.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 2 | Prime | Boundary case — smallest prime |
-| 1 | Not a prime | Boundary case — one is not prime |
-| -7 | Not a prime | Normal case — negative values are not prime |
-| 9 | Not a prime | Normal case — divisible by three |
-| 0 | Not a prime | Edge case — zero is not prime |
+| 2 | Enter a number: 2<br>The number is prime. | Boundary case — smallest prime |
+| 1 | Enter a number: 1<br>The number is not prime. | Boundary case — one is not prime |
+| -7 | Enter a number: -7<br>The number is not prime. | Normal case — negative values are not prime |
+| 9 | Enter a number: 9<br>The number is not prime. | Normal case — divisible by three |
+| 0 | Enter a number: 0<br>The number is not prime. | Edge case — zero is not prime |
 
 ## Constraints
 

@@ -6,28 +6,27 @@ Write a program that finds the largest decimal digit inside an integer. The sign
 
 ## Requirements
 
-- Print the largest digit as a single number on one line.
-- Read one integer from input and ignore a leading minus sign if one is present.
-- An input of 0 produces an output of 0.
-- Output only the digit, with no extra text.
+- Prompt with `Enter a number: ` and read one integer, ignoring a leading minus sign if one is present.
+- Print `The largest digit is X.`, where X is the largest decimal digit in the number.
+- An input of 0 produces `The largest digit is 0.`.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-5837
-8
+Enter a number: 5837
+The largest digit is 8.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| -492 | 9 | Normal case (negative number) |
-| 999999999 | 9 | Normal case (repeated digit) |
-| 0 | 0 | Boundary case (zero) |
-| 1000000000 | 1 | Edge case (largest input) |
-| -7 | 7 | Edge case (single digit) |
+| -492 | Enter a number: -492<br>The largest digit is 9. | Normal case (negative number) |
+| 999999999 | Enter a number: 999999999<br>The largest digit is 9. | Normal case (repeated digit) |
+| 0 | Enter a number: 0<br>The largest digit is 0. | Boundary case (zero) |
+| 1000000000 | Enter a number: 1000000000<br>The largest digit is 1. | Edge case (largest input) |
+| -7 | Enter a number: -7<br>The largest digit is 7. | Edge case (single digit) |
 
 ## Constraints
 

@@ -6,17 +6,16 @@ Read one line of text and decide whether it is a palindrome. A palindrome reads 
 
 ## Requirements
 
-- Print `Palindrome` if the line reads the same forwards and backwards, otherwise print `Not a palindrome`.
-- The input is one line of text.
-- The output is a single line containing exactly one of those two messages.
+- Prompt with exactly `Enter a line of text: `, then read one line of text.
+- Print exactly `The string is a palindrome.` if the line reads the same forwards and backwards; otherwise print exactly `The string is not a palindrome.`.
 - Compare in a case-sensitive way and include spaces and punctuation in the comparison; an empty line is a palindrome.
 - Use meaningful functions with clear responsibilities.
 
 ## Example Execution
 
 ```text
-level
-Palindrome
+Enter a line of text: level
+The string is a palindrome.
 ```
 
 ## Additional Examples
@@ -25,11 +24,11 @@ Here `(empty line)` marks a line with no characters.
 
 | Input | Expected Output | Description |
 |---|---|---|
-| hello | Not a palindrome | Normal case |
-| Racecar | Not a palindrome | Edge case (case-sensitive) |
-| (empty line) | Palindrome | Boundary case |
-| a b a | Palindrome | Normal case |
-| madam | Palindrome | Normal case |
+| hello | Enter a line of text: hello<br>The string is not a palindrome. | Normal case |
+| Racecar | Enter a line of text: Racecar<br>The string is not a palindrome. | Edge case (case-sensitive) |
+| (empty line) | Enter a line of text: <br>The string is a palindrome. | Boundary case |
+| a b a | Enter a line of text: a b a<br>The string is a palindrome. | Normal case |
+| madam | Enter a line of text: madam<br>The string is a palindrome. | Normal case |
 
 ## Constraints
 

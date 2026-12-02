@@ -1,14 +1,14 @@
-score = int(input())
+score = int(input("Enter the score: "))
 
 if score < 0 or score > 100:
-    print("Invalid score")
+    print("Invalid score.")
 elif score >= 90:
-    print("A")
+    print("The grade is A.")
 elif score >= 80:
-    print("B")
+    print("The grade is B.")
 elif score >= 70:
-    print("C")
+    print("The grade is C.")
 elif score >= 60:
-    print("D")
+    print("The grade is D.")
 else:
-    print("F")
+    print("The grade is F.")

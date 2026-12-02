@@ -6,5 +6,9 @@ def remove_spaces(text):
     return result
 
 
-line = input()
-print(remove_spaces(line))
+line = input("Enter a line of text: ")
+cleaned = remove_spaces(line)
+if cleaned:
+    print(f"The string without spaces is {cleaned}.")
+else:
+    print("The string without spaces is empty.")

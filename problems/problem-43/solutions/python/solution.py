@@ -5,5 +5,9 @@ def reverse_text(text):
     return reversed_text
 
 
-line = input()
-print(reverse_text(line))
+line = input("Enter a line of text: ")
+reversed_line = reverse_text(line)
+if reversed_line:
+    print(f"The reversed string is {reversed_line}.")
+else:
+    print("The reversed string is empty.")

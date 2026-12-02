@@ -6,27 +6,26 @@ Write a program that reads a positive integer N and calculates the sum of all wh
 
 ## Requirements
 
-- Output the sum of the integers from 1 through N as a single integer on its own line.
-- The input is a single positive integer N.
-- The output is exactly one line containing one integer, with no labels or extra text.
-- The sum must be built by repeated addition using an accumulator, not by a closed-form formula.
+- Prompt with `Enter the count: ` and read a single positive integer N.
+- Build the sum of the integers from 1 through N by repeated addition using an accumulator, not by a closed-form formula.
+- Print the result as `The sum is <sum>.`, replacing `<sum>` with the computed value.
 
 ## Example Execution
 
 ```text
-5
-15
+Enter the count: 5
+The sum is 15.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 1 | 1 | Boundary case — smallest allowed value |
-| 3 | 6 | Normal case |
-| 10 | 55 | Normal case — two-digit input |
-| 100 | 5050 | Edge case — larger input |
-| 10000 | 50005000 | Edge case — maximum allowed value |
+| 1 | Enter the count: 1<br>The sum is 1. | Boundary case — smallest allowed value |
+| 3 | Enter the count: 3<br>The sum is 6. | Normal case |
+| 10 | Enter the count: 10<br>The sum is 55. | Normal case — two-digit input |
+| 100 | Enter the count: 100<br>The sum is 5050. | Edge case — larger input |
+| 10000 | Enter the count: 10000<br>The sum is 50005000. | Edge case — maximum allowed value |
 
 ## Constraints
 

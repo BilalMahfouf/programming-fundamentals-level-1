@@ -8,6 +8,7 @@ int main()
 {
     std::string line;
 
+    std::cout << "Enter a binary number: ";
     if (!std::getline(std::cin, line)) {
         return 1;
     }
@@ -16,9 +17,9 @@ int main()
     }
 
     if (is_valid_binary(line)) {
-        std::cout << binary_to_decimal(line) << '\n';
+        std::cout << "The decimal value is " << binary_to_decimal(line) << ".\n";
     } else {
-        std::cout << "Invalid binary number\n";
+        std::cout << "Invalid input.\n";
     }
 
     return 0;

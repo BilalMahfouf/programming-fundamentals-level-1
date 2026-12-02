@@ -5,9 +5,10 @@ long long factorial_of(int number);
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
-    std::cout << factorial_of(number) << '\n';
+    std::cout << "The factorial is " << factorial_of(number) << ".\n";
 
     return 0;
 }

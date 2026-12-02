@@ -6,7 +6,15 @@ int main(void)
     int second;
     int candidate;
 
-    if (scanf("%d %d", &first, &second) != 2) {
+    printf("Enter the first number: ");
+    fflush(stdout);
+    if (scanf("%d", &first) != 1) {
+        return 1;
+    }
+
+    printf("Enter the second number: ");
+    fflush(stdout);
+    if (scanf("%d", &second) != 1) {
         return 1;
     }
 
@@ -19,6 +27,6 @@ int main(void)
         candidate--;
     }
 
-    printf("%d\n", candidate);
+    printf("The GCD is %d.\n", candidate);
     return 0;
 }

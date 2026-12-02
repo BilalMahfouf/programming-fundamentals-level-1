@@ -3,6 +3,7 @@
 int main()
 {
     int limit = 0;
+    std::cout << "Enter the count: ";
     std::cin >> limit;
 
     long long total = 0;
@@ -11,7 +12,7 @@ int main()
         total += number;
     }
 
-    std::cout << total << '\n';
+    std::cout << "The sum is " << total << ".\n";
 
     return 0;
 }

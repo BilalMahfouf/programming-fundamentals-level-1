@@ -5,5 +5,5 @@ def calculate_factorial(number):
     return factorial
 
 
-number = int(input())
-print(calculate_factorial(number))
+number = int(input("Enter a number: "))
+print(f"The factorial is {calculate_factorial(number)}.")

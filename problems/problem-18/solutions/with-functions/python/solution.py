@@ -12,8 +12,8 @@ def is_palindrome(number):
     return reversed_number == original
 
 
-number = int(input())
+number = int(input("Enter a number: "))
 if is_palindrome(number):
-    print("Palindrome")
+    print("The number is a palindrome.")
 else:
-    print("Not a palindrome")
+    print("The number is not a palindrome.")

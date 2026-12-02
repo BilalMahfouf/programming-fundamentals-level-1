@@ -12,5 +12,6 @@ def fibonacci_terms(count):
     return terms
 
 
-number_of_terms = int(input())
+number_of_terms = int(input("Enter the count: "))
+print(f"The first {number_of_terms} Fibonacci terms are:")
 print(" ".join(str(term) for term in fibonacci_terms(number_of_terms)))

@@ -6,14 +6,16 @@ int main(void)
 {
     int number;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%d", &number) != 1) {
         return 1;
     }
 
     if (sum_proper_divisors(number) == number) {
-        printf("Perfect\n");
+        printf("The number is perfect.\n");
     } else {
-        printf("Not a perfect number\n");
+        printf("The number is not perfect.\n");
     }
 
     return 0;

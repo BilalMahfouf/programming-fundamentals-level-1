@@ -5,9 +5,10 @@ long long reverse_number(long long value);
 int main()
 {
     long long value = 0;
+    std::cout << "Enter a number: ";
     std::cin >> value;
 
-    std::cout << reverse_number(value) << '\n';
+    std::cout << "The reversed number is " << reverse_number(value) << ".\n";
 
     return 0;
 }

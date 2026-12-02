@@ -6,7 +6,7 @@ int main(void)
 {
     int value = read_positive("Enter a positive integer: ");
 
-    printf("%d\n", value);
+    printf("The positive integer is %d.\n", value);
     return 0;
 }
 
@@ -17,6 +17,7 @@ int read_positive(const char *message)
     for (;;) {
         if (message != NULL && message[0] != '\0') {
             printf("%s", message);
+            fflush(stdout);
         }
 
         int result = scanf("%d", &value);

@@ -9,4 +9,4 @@ while True:
     if number > 0:
         break
 
-print(number)
+print(f"The positive integer is {number}.")

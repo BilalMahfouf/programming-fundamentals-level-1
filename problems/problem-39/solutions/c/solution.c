@@ -8,6 +8,8 @@ int read_values(int values[], int count)
     int index;
 
     for (index = 0; index < count; index++) {
+        printf("Enter value %d: ", index + 1);
+        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -54,6 +56,8 @@ int main(void)
     int merged[MERGED_CAPACITY];
     int merged_count;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &first_count) != 1) {
         return 1;
     }
@@ -63,6 +67,9 @@ int main(void)
     if (read_values(first, first_count) != 1) {
         return 1;
     }
+
+    printf("Enter the second count: ");
+    fflush(stdout);
     if (scanf("%d", &second_count) != 1) {
         return 1;
     }
@@ -74,6 +81,7 @@ int main(void)
     }
 
     merged_count = merge_arrays(first, first_count, second, second_count, merged);
+    printf("The merged array is:\n");
     print_values(merged, merged_count);
 
     return 0;

@@ -35,9 +35,9 @@ Consistency matters more than any particular style.
 
 ```c
 if (number % 2 == 0) {
-    printf("even\n");
+    printf("The number is even.\n");
 } else {
-    printf("odd\n");
+    printf("The number is odd.\n");
 }
 ```
 
@@ -111,7 +111,7 @@ an assumption, a non-obvious step, or a rule from the problem statement.
 ```c
 /* Divide by 2; a zero remainder means even. */
 if (number % 2 == 0) {
-    printf("even\n");
+    printf("The number is even.\n");
 }
 ```
 

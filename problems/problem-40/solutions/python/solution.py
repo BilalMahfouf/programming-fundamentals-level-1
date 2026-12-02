@@ -1,7 +1,7 @@
 def read_values(count):
     values = []
-    for _ in range(count):
-        values.append(int(input()))
+    for index in range(count):
+        values.append(int(input(f"Enter value {index + 1}: ")))
     return values
 
 
@@ -27,8 +27,9 @@ def print_values(values):
     print()
 
 
-count = int(input())
+count = int(input("Enter the count: "))
 values = read_values(count)
-k = int(input())
+k = int(input("Enter the number of positions to rotate: "))
 rotate_right(values, k)
+print("The rotated array is:")
 print_values(values)

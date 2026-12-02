@@ -3,6 +3,7 @@
 int main()
 {
     long long value = 0;
+    std::cout << "Enter a number: ";
     std::cin >> value;
 
     if (value < 0)
@@ -24,7 +25,7 @@ int main()
         }
     }
 
-    std::cout << digit_count << '\n';
+    std::cout << "The number has " << digit_count << " digits.\n";
 
     return 0;
 }

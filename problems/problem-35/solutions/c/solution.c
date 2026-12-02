@@ -7,6 +7,8 @@ int read_values(int values[], int count)
     int index;
 
     for (index = 0; index < count; index++) {
+        printf("Enter value %d: ", index + 1);
+        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -33,6 +35,8 @@ int main(void)
     int target;
     int found_index;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &count) != 1) {
         return 1;
     }
@@ -42,15 +46,18 @@ int main(void)
     if (read_values(values, count) != 1) {
         return 1;
     }
+
+    printf("Enter the value to search for: ");
+    fflush(stdout);
     if (scanf("%d", &target) != 1) {
         return 1;
     }
 
     found_index = linear_search(values, count, target);
     if (found_index == -1) {
-        printf("Not found\n");
+        printf("Not found.\n");
     } else {
-        printf("%d\n", found_index);
+        printf("Found at index %d.\n", found_index);
     }
 
     return 0;

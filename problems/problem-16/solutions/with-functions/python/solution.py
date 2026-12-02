@@ -12,5 +12,5 @@ def count_digits(number):
     return digit_count
 
 
-number = int(input())
-print(count_digits(number))
+number = int(input("Enter a number: "))
+print(f"The number has {count_digits(number)} digits.")

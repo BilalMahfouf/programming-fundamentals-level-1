@@ -8,6 +8,7 @@ std::vector<int> read_values(int count)
 
     for (int index = 0; index < count; index++) {
         int value;
+        std::cout << "Enter value " << (index + 1) << ": ";
         std::cin >> value;
         values.push_back(value);
     }
@@ -32,6 +33,7 @@ double calculate_average(int total, int count)
 int main()
 {
     int count;
+    std::cout << "Enter the count: ";
     std::cin >> count;
 
     std::vector<int> values = read_values(count);

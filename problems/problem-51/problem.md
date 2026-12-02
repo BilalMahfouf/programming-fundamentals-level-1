@@ -12,6 +12,7 @@ Build a small ATM that starts with a balance of 1000.00 and lets the user check 
 - Validate user input.
 - Input is a sequence of menu choices and amounts typed at the prompts.
 - Output is the exact menu, prompts, and messages shown in this problem.
+- Prompt with `Enter choice: ` for every menu selection and `Enter amount: ` before each deposit or withdrawal amount.
 - Reject an amount that is not a number or is less than or equal to zero with `Invalid amount.`, and reject a withdrawal larger than the balance with `Insufficient balance.`
 
 ## Example Execution
@@ -53,10 +54,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `2`, `500`, `1`, `4` | `Deposit successful. New balance: 1500.00`<br>`Balance: 1500.00`<br>`Goodbye!` | Normal case |
-| `3`, `1000`, `3`, `1`, `4` | `Withdrawal successful. New balance: 0.00`<br>`Insufficient balance.`<br>`Balance: 0.00`<br>`Goodbye!` | Boundary case |
-| `2`, `abc`, `3`, `-5`, `4` | `Invalid amount.`<br>`Invalid amount.`<br>`Goodbye!` | Edge case |
-| `9`, `4` | `Invalid choice.`<br>`Goodbye!` | Edge case |
+| `2`, `500`, `1`, `4` | --- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 2<br>Enter amount: 500<br>Deposit successful. New balance: 1500.00<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 1<br>Balance: 1500.00<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Normal case |
+| `3`, `1000`, `3`, `1`, `4` | --- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 3<br>Enter amount: 1000<br>Withdrawal successful. New balance: 0.00<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 3<br>Enter amount: 1<br>Insufficient balance.<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Boundary case |
+| `2`, `abc`, `3`, `-5`, `4` | --- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 2<br>Enter amount: abc<br>Invalid amount.<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 3<br>Enter amount: -5<br>Invalid amount.<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
+| `9`, `4` | --- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 9<br>Invalid choice.<br>--- ATM Menu ---<br>1. Check Balance<br>2. Deposit<br>3. Withdraw<br>4. Exit<br>Enter choice: 4<br>Goodbye! | Edge case |
 
 ## Constraints
 

@@ -14,7 +14,7 @@ def digit_sums(number):
     return even_sum, odd_sum
 
 
-number = int(input())
+number = int(input("Enter a number: "))
 even_sum, odd_sum = digit_sums(number)
 print("Even digit sum:", even_sum)
 print("Odd digit sum:", odd_sum)

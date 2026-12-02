@@ -9,6 +9,8 @@ int main(void)
     int even_sum = 0;
     int odd_sum = 0;
 
+    printf("Enter a number: ");
+    fflush(stdout);
     if (scanf("%lld", &number) != 1) {
         return 1;
     }

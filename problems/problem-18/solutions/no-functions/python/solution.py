@@ -1,4 +1,4 @@
-number = int(input())
+number = int(input("Enter a number: "))
 
 if number < 0:
     number = -number
@@ -11,6 +11,6 @@ while number > 0:
     number = number // 10
 
 if reversed_number == original:
-    print("Palindrome")
+    print("The number is a palindrome.")
 else:
-    print("Not a palindrome")
+    print("The number is not a palindrome.")

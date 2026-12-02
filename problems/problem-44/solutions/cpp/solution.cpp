@@ -22,15 +22,21 @@ bool is_palindrome(const std::string& text)
 int main()
 {
     std::string line;
+
+    std::cout << "Enter a line of text: ";
     std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
 
     if (is_palindrome(line))
     {
-        std::cout << "Palindrome" << std::endl;
+        std::cout << "The string is a palindrome." << std::endl;
     }
     else
     {
-        std::cout << "Not a palindrome" << std::endl;
+        std::cout << "The string is not a palindrome." << std::endl;
     }
 
     return 0;

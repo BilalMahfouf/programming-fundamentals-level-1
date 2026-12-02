@@ -6,11 +6,13 @@ int main()
     double celsius;
     double fahrenheit;
 
+    std::cout << "Enter the temperature in Celsius: ";
     std::cin >> celsius;
 
     fahrenheit = celsius * 9.0 / 5.0 + 32.0;
 
-    std::cout << std::fixed << std::setprecision(2) << fahrenheit << std::endl;
+    std::cout << std::fixed << std::setprecision(2)
+              << "The temperature in Fahrenheit is " << fahrenheit << ".\n";
 
     return 0;
 }

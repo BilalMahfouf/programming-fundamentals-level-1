@@ -7,6 +7,8 @@ int read_values(int values[], int count)
     int index;
 
     for (index = 0; index < count; index++) {
+        printf("Enter value %d: ", index + 1);
+        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -60,6 +62,8 @@ int main(void)
     int unique_values[CAPACITY];
     int unique_count;
 
+    printf("Enter the count: ");
+    fflush(stdout);
     if (scanf("%d", &count) != 1) {
         return 1;
     }
@@ -71,6 +75,7 @@ int main(void)
     }
 
     unique_count = build_unique(values, count, unique_values);
+    printf("The unique values are:\n");
     print_values(unique_values, unique_count);
 
     return 0;

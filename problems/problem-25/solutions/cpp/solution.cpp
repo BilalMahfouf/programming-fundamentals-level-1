@@ -6,9 +6,10 @@ int largest_digit(long long number);
 int main()
 {
     long long number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
-    std::cout << largest_digit(number) << '\n';
+    std::cout << "The largest digit is " << largest_digit(number) << ".\n";
     return 0;
 }
 

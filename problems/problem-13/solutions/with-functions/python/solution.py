@@ -4,5 +4,6 @@ def print_multiplication_table(number):
         print(number, "x", multiplier, "=", product)
 
 
-number = int(input())
+number = int(input("Enter a number: "))
+print(f"The multiplication table for {number} is:")
 print_multiplication_table(number)

@@ -4,7 +4,10 @@ int main()
 {
     int first = 0;
     int second = 0;
-    std::cin >> first >> second;
+    std::cout << "Enter the first number: ";
+    std::cin >> first;
+    std::cout << "Enter the second number: ";
+    std::cin >> second;
 
     int smaller = (first < second) ? first : second;
     int greatest_common_divisor = 1;
@@ -18,7 +21,7 @@ int main()
         }
     }
 
-    std::cout << greatest_common_divisor << '\n';
+    std::cout << "The GCD is " << greatest_common_divisor << ".\n";
 
     return 0;
 }

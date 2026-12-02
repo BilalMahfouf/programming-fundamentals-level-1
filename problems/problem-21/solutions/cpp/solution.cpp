@@ -5,8 +5,10 @@ void print_fibonacci(int count);
 int main()
 {
     int count = 0;
+    std::cout << "Enter the count: ";
     std::cin >> count;
 
+    std::cout << "The first " << count << " Fibonacci terms are:\n";
     print_fibonacci(count);
     return 0;
 }

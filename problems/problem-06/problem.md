@@ -6,28 +6,28 @@ Read two whole numbers, a and b, one on each line. Determine whether a is exactl
 
 ## Requirements
 
-- Print exactly `Cannot divide by zero`, `Divisible`, or `Not divisible`.
+- Prompt with `Enter the first number: ` and `Enter the second number: ` before reading each whole number.
+- Print exactly `The first number is divisible by the second.`, `The first number is not divisible by the second.`, or `Cannot divide by zero.`.
 - The input is two whole numbers on separate lines, first a and then b.
-- The output is a single phrase on one line.
 - Check for a zero divisor before doing any division-related check.
 
 ## Example Execution
 
 ```text
-10
-2
-Divisible
+Enter the first number: 10
+Enter the second number: 2
+The first number is divisible by the second.
 ```
 
 ## Additional Examples
 
 | Input | Expected Output | Description |
 |---|---|---|
-| 7<br>3 | Not divisible | Normal case |
-| 5<br>0 | Cannot divide by zero | Edge case with a zero divisor |
-| -12<br>4 | Divisible | Boundary case with a negative first number |
-| 0<br>9 | Divisible | Edge case with a zero first number |
-| 100<br>-10 | Divisible | Boundary case with a negative second number |
+| 7<br>3 | Enter the first number: 7<br>Enter the second number: 3<br>The first number is not divisible by the second. | Normal case |
+| 5<br>0 | Enter the first number: 5<br>Enter the second number: 0<br>Cannot divide by zero. | Edge case with a zero divisor |
+| -12<br>4 | Enter the first number: -12<br>Enter the second number: 4<br>The first number is divisible by the second. | Boundary case with a negative first number |
+| 0<br>9 | Enter the first number: 0<br>Enter the second number: 9<br>The first number is divisible by the second. | Edge case with a zero first number |
+| 100<br>-10 | Enter the first number: 100<br>Enter the second number: -10<br>The first number is divisible by the second. | Boundary case with a negative second number |
 
 ## Constraints
 

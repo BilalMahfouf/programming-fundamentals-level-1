@@ -9,6 +9,7 @@ Build a game of rock-paper-scissors against the computer. The computer makes a r
 - Use a random choice for the computer in every round, not a fixed or hardcoded answer.
 - Use a menu and a loop so the user can perform multiple operations.
 - The repeating play prompt is the only menu for this game.
+- Prompt with `Choose rock, paper, or scissors (or q to quit): ` before every round.
 - Divide the program into meaningful functions.
 - Validate user input.
 - Input is a sequence of choices typed at the single prompt: `rock`, `paper`, `scissors`, or `q`.
@@ -33,10 +34,10 @@ Goodbye!
 
 | Input | Expected Output | Description |
 |---|---|---|
-| `paper`, `q` (computer chose rock) | `You chose: paper`<br>`Computer chose: rock`<br>`You win!`<br>`Score - Player: 1, Computer: 0, Draws: 0` | Normal case |
-| `scissors`, `q` (computer chose rock) | `You chose: scissors`<br>`Computer chose: rock`<br>`Computer wins!`<br>`Score - Player: 0, Computer: 1, Draws: 0` | Normal case |
-| `rock`, `q` (computer chose rock) | `It's a tie!`<br>`Score - Player: 0, Computer: 0, Draws: 0` | Boundary case |
-| `lizard`, `q` | `Invalid choice.`<br>`Final score - Player: 0, Computer: 0, Draws: 0` | Edge case |
+| `paper`, `q` (computer chose rock) | Choose rock, paper, or scissors (or q to quit): paper<br>You chose: paper<br>Computer chose: rock<br>You win!<br>Score - Player: 1, Computer: 0, Draws: 0<br>Choose rock, paper, or scissors (or q to quit): q<br>Final score - Player: 1, Computer: 0, Draws: 0<br>Goodbye! | Normal case |
+| `scissors`, `q` (computer chose rock) | Choose rock, paper, or scissors (or q to quit): scissors<br>You chose: scissors<br>Computer chose: rock<br>Computer wins!<br>Score - Player: 0, Computer: 1, Draws: 0<br>Choose rock, paper, or scissors (or q to quit): q<br>Final score - Player: 0, Computer: 1, Draws: 0<br>Goodbye! | Normal case |
+| `rock`, `q` (computer chose rock) | Choose rock, paper, or scissors (or q to quit): rock<br>You chose: rock<br>Computer chose: rock<br>It's a tie!<br>Score - Player: 0, Computer: 0, Draws: 1<br>Choose rock, paper, or scissors (or q to quit): q<br>Final score - Player: 0, Computer: 0, Draws: 1<br>Goodbye! | Boundary case |
+| `lizard`, `q` | Choose rock, paper, or scissors (or q to quit): lizard<br>Invalid choice.<br>Choose rock, paper, or scissors (or q to quit): q<br>Final score - Player: 0, Computer: 0, Draws: 0<br>Goodbye! | Edge case |
 
 ## Constraints
 

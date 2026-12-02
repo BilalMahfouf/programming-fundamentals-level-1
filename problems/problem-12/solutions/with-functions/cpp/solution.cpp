@@ -5,9 +5,10 @@ long long sum_up_to(int limit);
 int main()
 {
     int limit = 0;
+    std::cout << "Enter the count: ";
     std::cin >> limit;
 
-    std::cout << sum_up_to(limit) << '\n';
+    std::cout << "The sum is " << sum_up_to(limit) << ".\n";
 
     return 0;
 }

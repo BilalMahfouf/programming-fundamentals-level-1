@@ -63,7 +63,12 @@ int main()
     int longest_word = 0;
     double average = 0.0;
 
+    std::cout << "Enter a line of text: ";
     std::getline(std::cin, line);
+    if (!line.empty() && line.back() == '\r')
+    {
+        line.pop_back();
+    }
     analyze_words(line, word_count, longest_word, average);
 
     std::cout << "Words: " << word_count << std::endl;

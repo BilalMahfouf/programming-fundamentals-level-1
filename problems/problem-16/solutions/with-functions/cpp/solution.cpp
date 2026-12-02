@@ -5,9 +5,10 @@ int count_digits(long long value);
 int main()
 {
     long long value = 0;
+    std::cout << "Enter a number: ";
     std::cin >> value;
 
-    std::cout << count_digits(value) << '\n';
+    std::cout << "The number has " << count_digits(value) << " digits.\n";
 
     return 0;
 }

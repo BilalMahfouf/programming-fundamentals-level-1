@@ -5,8 +5,10 @@ void print_multiplication_table(int number);
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
+    std::cout << "The multiplication table for " << number << " is:\n";
     print_multiplication_table(number);
 
     return 0;

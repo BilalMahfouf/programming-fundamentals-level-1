@@ -3,6 +3,7 @@
 int main()
 {
     int number = 0;
+    std::cout << "Enter a number: ";
     std::cin >> number;
 
     bool prime = false;
@@ -21,11 +22,11 @@ int main()
 
     if (prime)
     {
-        std::cout << "Prime\n";
+        std::cout << "The number is prime.\n";
     }
     else
     {
-        std::cout << "Not a prime\n";
+        std::cout << "The number is not prime.\n";
     }
 
     return 0;

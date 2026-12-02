@@ -1,7 +1,7 @@
 def read_values(count):
     values = []
-    for _ in range(count):
-        values.append(int(input()))
+    for index in range(count):
+        values.append(int(input(f"Enter value {index + 1}: ")))
     return values
 
 
@@ -21,7 +21,7 @@ def find_max(values):
     return largest
 
 
-count = int(input())
+count = int(input("Enter the count: "))
 values = read_values(count)
 print("Minimum:", find_min(values))
 print("Maximum:", find_max(values))
