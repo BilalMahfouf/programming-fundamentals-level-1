@@ -13,13 +13,8 @@ Read one whole number representing a year. Decide whether it is a leap year. A y
 
 ## Example Execution
 
-Input:
 ```text
 2024
-```
-
-Output:
-```text
 Leap year
 ```
 

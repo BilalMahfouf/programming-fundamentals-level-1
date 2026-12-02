@@ -13,13 +13,8 @@ Write a program that prints every whole number from 1 up to a given number N. Th
 
 ## Example Execution
 
-Input:
 ```text
 5
-```
-
-Output:
-```text
 1
 2
 3

@@ -13,13 +13,8 @@ Write a program that reads an integer and checks whether it is prime. A prime nu
 
 ## Example Execution
 
-Input:
 ```text
 7
-```
-
-Output:
-```text
 Prime
 ```
 

@@ -14,13 +14,8 @@ The Fibonacci sequence starts with 0 and 1, and each following term is the sum o
 
 ## Example Execution
 
-Input:
 ```text
 5
-```
-
-Output:
-```text
 0 1 1 2 3
 ```
 

@@ -14,13 +14,8 @@ Read one line of text and decide whether it is a palindrome. A palindrome reads 
 
 ## Example Execution
 
-Input:
 ```text
 level
-```
-
-Output:
-```text
 Palindrome
 ```
 

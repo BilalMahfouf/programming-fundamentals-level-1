@@ -13,13 +13,8 @@ Write a program that reads a positive integer N and prints its multiplication ta
 
 ## Example Execution
 
-Input:
 ```text
 7
-```
-
-Output:
-```text
 7 x 1 = 7
 7 x 2 = 14
 7 x 3 = 21

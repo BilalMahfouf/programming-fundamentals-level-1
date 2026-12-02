@@ -16,47 +16,36 @@ Build a small ATM that starts with a balance of 1000.00 and lets the user check 
 
 ## Example Execution
 
-Input:
-```text
-1
-2
-250.50
-3
-100
-4
-```
-
-Output:
 ```text
 --- ATM Menu ---
 1. Check Balance
 2. Deposit
 3. Withdraw
 4. Exit
-Enter choice: 
+Enter choice: 1
 Balance: 1000.00
 --- ATM Menu ---
 1. Check Balance
 2. Deposit
 3. Withdraw
 4. Exit
-Enter choice: 
-Enter amount: 
+Enter choice: 2
+Enter amount: 250.50
 Deposit successful. New balance: 1250.50
 --- ATM Menu ---
 1. Check Balance
 2. Deposit
 3. Withdraw
 4. Exit
-Enter choice: 
-Enter amount: 
+Enter choice: 3
+Enter amount: 100
 Withdrawal successful. New balance: 1150.50
 --- ATM Menu ---
 1. Check Balance
 2. Deposit
 3. Withdraw
 4. Exit
-Enter choice: 
+Enter choice: 4
 Goodbye!
 ```
 

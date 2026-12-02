@@ -13,13 +13,8 @@ Write a program that reads a positive integer N and calculates the sum of all wh
 
 ## Example Execution
 
-Input:
 ```text
 5
-```
-
-Output:
-```text
 15
 ```
 

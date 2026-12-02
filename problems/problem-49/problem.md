@@ -14,13 +14,8 @@ Read one line of text and analyze its words. Report the number of words, the len
 
 ## Example Execution
 
-Input:
 ```text
 hello world
-```
-
-Output:
-```text
 Words: 2
 Longest word length: 5
 Average word length: 5.0

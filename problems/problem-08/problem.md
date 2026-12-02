@@ -13,15 +13,10 @@ Read three positive numbers, one on each line, representing the lengths of three
 
 ## Example Execution
 
-Input:
 ```text
 3
 4
 5
-```
-
-Output:
-```text
 Valid triangle
 ```
 

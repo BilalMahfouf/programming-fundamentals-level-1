@@ -13,16 +13,11 @@ Write a program that asks the user for a positive integer and keeps asking until
 
 ## Example Execution
 
-Input:
 ```text
 abc
 0
 -5
 8
-```
-
-Output:
-```text
 8
 ```
 

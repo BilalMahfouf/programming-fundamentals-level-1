@@ -17,47 +17,31 @@ Build an inventory program that keeps a list of item names and their quantities.
 
 ## Example Execution
 
-Input:
-```text
-1
-Apple
-10
-1
-Banana
-0
-3
-2
-Banana
-3
-4
-```
-
-Output:
 ```text
 --- Inventory Menu ---
 1. Add Item
 2. Remove Item
 3. List Items
 4. Exit
-Enter choice: 
-Enter item name: 
-Enter quantity: 
+Enter choice: 1
+Enter item name: Apple
+Enter quantity: 10
 Item added.
 --- Inventory Menu ---
 1. Add Item
 2. Remove Item
 3. List Items
 4. Exit
-Enter choice: 
-Enter item name: 
-Enter quantity: 
+Enter choice: 1
+Enter item name: Banana
+Enter quantity: 0
 Item added.
 --- Inventory Menu ---
 1. Add Item
 2. Remove Item
 3. List Items
 4. Exit
-Enter choice: 
+Enter choice: 3
 Apple - 10
 Banana - 0
 --- Inventory Menu ---
@@ -65,22 +49,22 @@ Banana - 0
 2. Remove Item
 3. List Items
 4. Exit
-Enter choice: 
-Enter item name: 
+Enter choice: 2
+Enter item name: Banana
 Item removed.
 --- Inventory Menu ---
 1. Add Item
 2. Remove Item
 3. List Items
 4. Exit
-Enter choice: 
+Enter choice: 3
 Apple - 10
 --- Inventory Menu ---
 1. Add Item
 2. Remove Item
 3. List Items
 4. Exit
-Enter choice: 
+Enter choice: 4
 Goodbye!
 ```
 

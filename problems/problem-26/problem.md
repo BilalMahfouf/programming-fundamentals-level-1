@@ -14,13 +14,8 @@ Write a program that converts a non-negative integer from decimal (base 10) to b
 
 ## Example Execution
 
-Input:
 ```text
 13
-```
-
-Output:
-```text
 1101
 ```
 

@@ -13,13 +13,8 @@ Read one whole number. Decide whether it is positive, negative, or zero. Print P
 
 ## Example Execution
 
-Input:
 ```text
 -5
-```
-
-Output:
-```text
 Negative
 ```
 

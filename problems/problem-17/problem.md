@@ -13,13 +13,8 @@ Write a program that reads an integer and prints its digits in reverse order. Le
 
 ## Example Execution
 
-Input:
 ```text
 1234
-```
-
-Output:
-```text
 4321
 ```
 

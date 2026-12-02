@@ -13,13 +13,8 @@ Read one whole number representing units of electricity used. The rate per unit 
 
 ## Example Execution
 
-Input:
 ```text
 150
-```
-
-Output:
-```text
 1050.00
 ```
 

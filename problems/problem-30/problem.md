@@ -15,17 +15,12 @@ Write a guessing game in which the program secretly chooses a whole number from 
 
 ## Example Execution
 
-Input:
 ```text
 50
-25
-37
-```
-
-Output:
-```text
 Too high
+25
 Too low
+37
 Correct!
 Attempts: 3
 ```

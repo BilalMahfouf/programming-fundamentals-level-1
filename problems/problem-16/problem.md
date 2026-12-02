@@ -13,13 +13,8 @@ Write a program that reads an integer and counts how many decimal digits it has.
 
 ## Example Execution
 
-Input:
 ```text
 12345
-```
-
-Output:
-```text
 5
 ```
 

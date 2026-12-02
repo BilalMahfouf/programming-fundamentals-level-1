@@ -13,17 +13,12 @@ Read a count N, then read N whole numbers. Add them all together and find their 
 
 ## Example Execution
 
-Input:
 ```text
 4
 10
 20
 30
 40
-```
-
-Output:
-```text
 Sum: 100
 Average: 25.00
 ```

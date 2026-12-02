@@ -13,7 +13,6 @@ Read a count N, then read N whole numbers. Two values are distinct when they are
 
 ## Example Execution
 
-Input:
 ```text
 6
 4
@@ -22,10 +21,6 @@ Input:
 7
 3
 5
-```
-
-Output:
-```text
 5
 ```
 

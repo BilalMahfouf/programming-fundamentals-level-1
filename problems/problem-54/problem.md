@@ -18,19 +18,14 @@ Build a game of rock-paper-scissors against the computer. The computer makes a r
 
 ## Example Execution
 
-Input:
 ```text
-rock
-q
-```
-
-Output:
-```text
-Choose rock, paper, or scissors (or q to quit): You chose: rock
+Choose rock, paper, or scissors (or q to quit): rock
+You chose: rock
 Computer chose: scissors
 You win!
 Score - Player: 1, Computer: 0, Draws: 0
-Choose rock, paper, or scissors (or q to quit): Final score - Player: 1, Computer: 0, Draws: 0
+Choose rock, paper, or scissors (or q to quit): q
+Final score - Player: 1, Computer: 0, Draws: 0
 Goodbye!
 ```
 

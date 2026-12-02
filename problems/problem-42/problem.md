@@ -14,13 +14,8 @@ Read one line of text and count its vowels and consonants. Vowels are a, e, i, o
 
 ## Example Execution
 
-Input:
 ```text
 Hello World
-```
-
-Output:
-```text
 Vowels: 3
 Consonants: 7
 ```

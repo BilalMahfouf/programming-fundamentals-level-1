@@ -13,14 +13,9 @@ Write a program that reads two positive integers and finds their greatest common
 
 ## Example Execution
 
-Input:
 ```text
 12
 8
-```
-
-Output:
-```text
 4
 ```
 

@@ -14,14 +14,9 @@ Write a program that counts how many times a chosen digit appears inside an inte
 
 ## Example Execution
 
-Input:
 ```text
 1221
 2
-```
-
-Output:
-```text
 2
 ```
 

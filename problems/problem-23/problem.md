@@ -14,13 +14,8 @@ A perfect number equals the sum of its proper divisors. Proper divisors are the 
 
 ## Example Execution
 
-Input:
 ```text
 6
-```
-
-Output:
-```text
 Perfect
 ```
 

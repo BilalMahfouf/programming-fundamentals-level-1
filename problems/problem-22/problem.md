@@ -14,13 +14,8 @@ An Armstrong number is an n-digit number that equals the sum of each of its digi
 
 ## Example Execution
 
-Input:
 ```text
 153
-```
-
-Output:
-```text
 Armstrong
 ```
 

@@ -17,45 +17,31 @@ Build a grade program that stores several students, each with a name and an inte
 
 ## Example Execution
 
-Input:
-```text
-1
-Alice
-85
-1
-Bob
-92
-2
-3
-4
-```
-
-Output:
 ```text
 --- Grade Menu ---
 1. Add Student
 2. Display Students
 3. Average Marks
 4. Exit
-Enter choice: 
-Enter name: 
-Enter marks: 
+Enter choice: 1
+Enter name: Alice
+Enter marks: 85
 Student added.
 --- Grade Menu ---
 1. Add Student
 2. Display Students
 3. Average Marks
 4. Exit
-Enter choice: 
-Enter name: 
-Enter marks: 
+Enter choice: 1
+Enter name: Bob
+Enter marks: 92
 Student added.
 --- Grade Menu ---
 1. Add Student
 2. Display Students
 3. Average Marks
 4. Exit
-Enter choice: 
+Enter choice: 2
 Name: Alice, Marks: 85
 Name: Bob, Marks: 92
 --- Grade Menu ---
@@ -63,14 +49,14 @@ Name: Bob, Marks: 92
 2. Display Students
 3. Average Marks
 4. Exit
-Enter choice: 
+Enter choice: 3
 Average marks: 88.50
 --- Grade Menu ---
 1. Add Student
 2. Display Students
 3. Average Marks
 4. Exit
-Enter choice: 
+Enter choice: 4
 Goodbye!
 ```
 

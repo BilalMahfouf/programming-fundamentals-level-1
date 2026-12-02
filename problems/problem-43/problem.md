@@ -14,13 +14,8 @@ Read one line of text and print the same characters in reverse order. The last c
 
 ## Example Execution
 
-Input:
 ```text
 hello
-```
-
-Output:
-```text
 olleh
 ```
 

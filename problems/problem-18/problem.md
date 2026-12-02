@@ -13,13 +13,8 @@ A number is a palindrome if it reads the same forwards and backwards. Write a pr
 
 ## Example Execution
 
-Input:
 ```text
 121
-```
-
-Output:
-```text
 Palindrome
 ```
 

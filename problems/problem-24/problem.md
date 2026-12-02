@@ -14,13 +14,8 @@ Write a program that examines the decimal digits of an integer and adds them in 
 
 ## Example Execution
 
-Input:
 ```text
 1234
-```
-
-Output:
-```text
 Even digit sum: 6
 Odd digit sum: 4
 ```

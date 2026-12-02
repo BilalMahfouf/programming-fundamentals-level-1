@@ -13,13 +13,8 @@ Read one whole number. Decide whether the number is even or odd. Print the word 
 
 ## Example Execution
 
-Input:
 ```text
 7
-```
-
-Output:
-```text
 Odd
 ```
 

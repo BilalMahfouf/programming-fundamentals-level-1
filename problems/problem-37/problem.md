@@ -13,7 +13,6 @@ Read a count N, then read N whole numbers. Keep only the first occurrence of eac
 
 ## Example Execution
 
-Input:
 ```text
 8
 3
@@ -24,10 +23,6 @@ Input:
 4
 2
 3
-```
-
-Output:
-```text
 3 1 2 4
 ```
 

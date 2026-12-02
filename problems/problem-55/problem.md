@@ -17,14 +17,9 @@ Build a program that reads one password and reports whether it is valid. A valid
 
 ## Example Execution
 
-Input:
 ```text
-abc
-```
-
-Output:
-```text
-Enter password: Password must be at least 8 characters long.
+Enter password: abc
+Password must be at least 8 characters long.
 Password must contain an uppercase letter.
 Password must contain a digit.
 ```

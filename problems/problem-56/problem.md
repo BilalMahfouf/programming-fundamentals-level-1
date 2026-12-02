@@ -18,22 +18,15 @@ Build a bill generator for a small shop. The user enters items one at a time, gi
 
 ## Example Execution
 
-Input:
 ```text
-Pen
-2.50
-3
-Book
-12
-1
-done
-```
-
-Output:
-```text
-Enter item name (or 'done' to finish): Enter price: Enter quantity: 
-Enter item name (or 'done' to finish): Enter price: Enter quantity: 
-Enter item name (or 'done' to finish): Pen x 3 = 7.50
+Enter item name (or 'done' to finish): Pen
+Enter price: 2.50
+Enter quantity: 3
+Enter item name (or 'done' to finish): Book
+Enter price: 12
+Enter quantity: 1
+Enter item name (or 'done' to finish): done
+Pen x 3 = 7.50
 Book x 1 = 12.00
 Subtotal: 19.50
 Tax (10%): 1.95

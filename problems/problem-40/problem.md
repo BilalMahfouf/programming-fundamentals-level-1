@@ -13,7 +13,6 @@ Read a count N, then N whole numbers, then a whole number k. Rotate the collecti
 
 ## Example Execution
 
-Input:
 ```text
 5
 1
@@ -22,10 +21,6 @@ Input:
 4
 5
 2
-```
-
-Output:
-```text
 4 5 1 2 3
 ```
 

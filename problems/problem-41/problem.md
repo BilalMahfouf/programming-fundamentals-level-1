@@ -14,13 +14,8 @@ Read one line of text and report how many characters it contains. Every characte
 
 ## Example Execution
 
-Input:
 ```text
 hello
-```
-
-Output:
-```text
 5
 ```
 

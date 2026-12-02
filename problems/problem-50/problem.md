@@ -14,13 +14,8 @@ Read one line of text and count four kinds of characters. Report the number of E
 
 ## Example Execution
 
-Input:
 ```text
 Hello 123
-```
-
-Output:
-```text
 Uppercase: 1
 Lowercase: 4
 Digits: 3

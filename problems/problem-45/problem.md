@@ -14,13 +14,8 @@ Read one line of text and count its words. A word is a run of non-whitespace cha
 
 ## Example Execution
 
-Input:
 ```text
 hello world
-```
-
-Output:
-```text
 2
 ```
 

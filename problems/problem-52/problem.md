@@ -17,18 +17,6 @@ Build a banking program that works with one account at a time. The user can crea
 
 ## Example Execution
 
-Input:
-```text
-1
-Asha
-200
-2
-50.25
-4
-5
-```
-
-Output:
 ```text
 --- Banking Menu ---
 1. Create Account
@@ -36,9 +24,9 @@ Output:
 3. Withdraw
 4. Display Account
 5. Exit
-Enter choice: 
-Enter name: 
-Enter initial deposit: 
+Enter choice: 1
+Enter name: Asha
+Enter initial deposit: 200
 Account created.
 --- Banking Menu ---
 1. Create Account
@@ -46,8 +34,8 @@ Account created.
 3. Withdraw
 4. Display Account
 5. Exit
-Enter choice: 
-Enter amount: 
+Enter choice: 2
+Enter amount: 50.25
 Deposit successful.
 --- Banking Menu ---
 1. Create Account
@@ -55,7 +43,7 @@ Deposit successful.
 3. Withdraw
 4. Display Account
 5. Exit
-Enter choice: 
+Enter choice: 4
 Name: Asha
 Balance: 250.25
 --- Banking Menu ---
@@ -64,7 +52,7 @@ Balance: 250.25
 3. Withdraw
 4. Display Account
 5. Exit
-Enter choice: 
+Enter choice: 5
 Goodbye!
 ```
 

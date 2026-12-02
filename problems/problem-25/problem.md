@@ -14,13 +14,8 @@ Write a program that finds the largest decimal digit inside an integer. The sign
 
 ## Example Execution
 
-Input:
 ```text
 5837
-```
-
-Output:
-```text
 8
 ```
 

@@ -13,7 +13,6 @@ Read a count N, then read N whole numbers. Decide for each number whether it is 
 
 ## Example Execution
 
-Input:
 ```text
 5
 1
@@ -21,10 +20,6 @@ Input:
 3
 4
 5
-```
-
-Output:
-```text
 Even: 2
 Odd: 3
 ```

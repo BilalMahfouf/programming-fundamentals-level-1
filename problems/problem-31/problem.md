@@ -13,7 +13,6 @@ Read a count N, then read N whole numbers. Find the smallest and the largest of 
 
 ## Example Execution
 
-Input:
 ```text
 5
 3
@@ -21,10 +20,6 @@ Input:
 7
 0
 2
-```
-
-Output:
-```text
 Minimum: -1
 Maximum: 7
 ```

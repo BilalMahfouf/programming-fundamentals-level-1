@@ -13,15 +13,10 @@ Read three whole numbers, one on each line. Find the largest of the three values
 
 ## Example Execution
 
-Input:
 ```text
 3
 9
 5
-```
-
-Output:
-```text
 9
 ```
 

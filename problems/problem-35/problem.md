@@ -13,7 +13,6 @@ Read a count N, then N whole numbers, and then one more whole number called the 
 
 ## Example Execution
 
-Input:
 ```text
 5
 10
@@ -22,10 +21,6 @@ Input:
 40
 50
 30
-```
-
-Output:
-```text
 2
 ```
 

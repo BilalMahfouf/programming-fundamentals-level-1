@@ -13,14 +13,9 @@ Read two whole numbers, a and b, one on each line. Determine whether a is exactl
 
 ## Example Execution
 
-Input:
 ```text
 10
 2
-```
-
-Output:
-```text
 Divisible
 ```
 

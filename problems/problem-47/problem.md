@@ -14,13 +14,8 @@ Read one line of text and print it with every ordinary space removed. Tabs and o
 
 ## Example Execution
 
-Input:
 ```text
 a b c
-```
-
-Output:
-```text
 abc
 ```
 

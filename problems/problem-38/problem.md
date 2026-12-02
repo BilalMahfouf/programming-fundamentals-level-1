@@ -13,7 +13,6 @@ Read a count N, then read N whole numbers. Sort them from smallest to largest us
 
 ## Example Execution
 
-Input:
 ```text
 5
 5
@@ -21,10 +20,6 @@ Input:
 4
 2
 3
-```
-
-Output:
-```text
 1 2 3 4 5
 ```
 

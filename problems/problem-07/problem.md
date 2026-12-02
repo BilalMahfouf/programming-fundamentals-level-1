@@ -13,13 +13,8 @@ Read one floating-point number representing a temperature in Celsius. Convert it
 
 ## Example Execution
 
-Input:
 ```text
 0
-```
-
-Output:
-```text
 32.00
 ```
 

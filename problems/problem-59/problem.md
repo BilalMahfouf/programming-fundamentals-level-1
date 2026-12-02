@@ -16,54 +16,39 @@ Build a contact book that stores names paired with phone numbers. The user can a
 
 ## Example Execution
 
-Input:
-```text
-1
-Asha
-1234567
-1
-Ben
-7654321
-2
-Asha
-3
-4
-```
-
-Output:
 ```text
 --- Contact Menu ---
 1. Add Contact
 2. Search Contact
 3. List Contacts
 4. Exit
-Enter choice: 
-Enter name: 
-Enter phone: 
+Enter choice: 1
+Enter name: Asha
+Enter phone: 1234567
 Contact added.
 --- Contact Menu ---
 1. Add Contact
 2. Search Contact
 3. List Contacts
 4. Exit
-Enter choice: 
-Enter name: 
-Enter phone: 
+Enter choice: 1
+Enter name: Ben
+Enter phone: 7654321
 Contact added.
 --- Contact Menu ---
 1. Add Contact
 2. Search Contact
 3. List Contacts
 4. Exit
-Enter choice: 
-Enter name: 
+Enter choice: 2
+Enter name: Asha
 Name: Asha, Phone: 1234567
 --- Contact Menu ---
 1. Add Contact
 2. Search Contact
 3. List Contacts
 4. Exit
-Enter choice: 
+Enter choice: 3
 Asha - 1234567
 Ben - 7654321
 --- Contact Menu ---
@@ -71,7 +56,7 @@ Ben - 7654321
 2. Search Contact
 3. List Contacts
 4. Exit
-Enter choice: 
+Enter choice: 4
 Goodbye!
 ```
 

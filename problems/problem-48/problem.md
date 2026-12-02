@@ -14,14 +14,9 @@ Read a line of text and then a second line containing a pattern. Report the zero
 
 ## Example Execution
 
-Input:
 ```text
 hello
 lo
-```
-
-Output:
-```text
 3
 ```
 

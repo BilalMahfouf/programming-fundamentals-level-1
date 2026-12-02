@@ -14,14 +14,9 @@ Write a program that lists all prime numbers inside an inclusive range. A prime 
 
 ## Example Execution
 
-Input:
 ```text
 10
 20
-```
-
-Output:
-```text
 11
 13
 17

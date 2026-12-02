@@ -13,7 +13,6 @@ Read a count N, then N whole numbers, then a count M, then M whole numbers. Comb
 
 ## Example Execution
 
-Input:
 ```text
 3
 1
@@ -22,10 +21,6 @@ Input:
 2
 4
 5
-```
-
-Output:
-```text
 1 2 3 4 5
 ```
 

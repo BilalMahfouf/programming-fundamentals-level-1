@@ -13,14 +13,9 @@ Read an original price and a discount percentage on separate lines. The final pr
 
 ## Example Execution
 
-Input:
 ```text
 100
 20
-```
-
-Output:
-```text
 80.00
 ```
 

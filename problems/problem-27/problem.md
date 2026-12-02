@@ -14,13 +14,8 @@ Write a program that converts a binary number to its decimal value. A binary num
 
 ## Example Execution
 
-Input:
 ```text
 1011
-```
-
-Output:
-```text
 11
 ```
 

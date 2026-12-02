@@ -13,13 +13,8 @@ Read one whole number score. Assign a letter grade to the score. A score of 90 o
 
 ## Example Execution
 
-Input:
 ```text
 85
-```
-
-Output:
-```text
 B
 ```
 

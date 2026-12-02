@@ -17,23 +17,6 @@ Build a task manager that keeps a list of tasks, each with a title and a complet
 
 ## Example Execution
 
-Input:
-```text
-1
-Write notes
-1
-Run tests
-2
-3
-1
-2
-4
-2
-2
-5
-```
-
-Output:
 ```text
 --- Task Menu ---
 1. Add Task
@@ -41,8 +24,8 @@ Output:
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
-Enter task title: 
+Enter choice: 1
+Enter task title: Write notes
 Task added.
 --- Task Menu ---
 1. Add Task
@@ -50,8 +33,8 @@ Task added.
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
-Enter task title: 
+Enter choice: 1
+Enter task title: Run tests
 Task added.
 --- Task Menu ---
 1. Add Task
@@ -59,7 +42,7 @@ Task added.
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
+Enter choice: 2
 [ ] Write notes
 [ ] Run tests
 --- Task Menu ---
@@ -68,8 +51,8 @@ Enter choice:
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
-Enter task number: 
+Enter choice: 3
+Enter task number: 1
 Task completed.
 --- Task Menu ---
 1. Add Task
@@ -77,7 +60,7 @@ Task completed.
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
+Enter choice: 2
 [x] Write notes
 [ ] Run tests
 --- Task Menu ---
@@ -86,8 +69,8 @@ Enter choice:
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
-Enter task number: 
+Enter choice: 4
+Enter task number: 2
 Task deleted.
 --- Task Menu ---
 1. Add Task
@@ -95,7 +78,7 @@ Task deleted.
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
+Enter choice: 2
 [x] Write notes
 --- Task Menu ---
 1. Add Task
@@ -103,7 +86,7 @@ Enter choice:
 3. Mark Task Complete
 4. Delete Task
 5. Exit
-Enter choice: 
+Enter choice: 5
 Goodbye!
 ```
 

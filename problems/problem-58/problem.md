@@ -19,33 +19,28 @@ Build a short multiple-choice quiz with exactly three general-knowledge question
 
 ## Example Execution
 
-Input:
-```text
-C
-A
-D
-```
-
-Output:
 ```text
 Question 1: What is 7 + 5?
 A. 10
 B. 11
 C. 12
 D. 13
-Enter answer (A/B/C/D): Correct!
+Enter answer (A/B/C/D): C
+Correct!
 Question 2: How many days are in a week?
 A. 5
 B. 6
 C. 7
 D. 8
-Enter answer (A/B/C/D): Wrong!
+Enter answer (A/B/C/D): A
+Wrong!
 Question 3: What is the capital of France?
 A. Berlin
 B. Madrid
 C. London
 D. Paris
-Enter answer (A/B/C/D): Correct!
+Enter answer (A/B/C/D): D
+Correct!
 Score: 2/3
 ```
 

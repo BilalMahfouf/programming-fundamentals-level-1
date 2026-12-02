@@ -14,14 +14,9 @@ Read a line of text and then a second line containing exactly one character. Rep
 
 ## Example Execution
 
-Input:
 ```text
 banana
 a
-```
-
-Output:
-```text
 3
 ```
 

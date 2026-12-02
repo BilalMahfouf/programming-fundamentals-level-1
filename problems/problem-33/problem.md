@@ -13,7 +13,6 @@ Read a count N, then read N whole numbers. Make a second collection that holds t
 
 ## Example Execution
 
-Input:
 ```text
 5
 1
@@ -21,10 +20,6 @@ Input:
 3
 4
 5
-```
-
-Output:
-```text
 Reversed (copy): 5 4 3 2 1
 Reversed (in place): 5 4 3 2 1
 ```
