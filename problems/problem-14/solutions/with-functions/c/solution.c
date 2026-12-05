@@ -7,7 +7,6 @@ int main(void)
     int limit;
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%d", &limit) != 1) {
         return 1;
     }

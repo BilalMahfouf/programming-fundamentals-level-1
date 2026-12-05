@@ -8,7 +8,6 @@ int read_values(int values[], int count)
 
     for (index = 0; index < count; index++) {
         printf("Enter value %d: ", index + 1);
-        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -55,7 +54,6 @@ int main(void)
     int k;
 
     printf("Enter the count: ");
-    fflush(stdout);
     if (scanf("%d", &count) != 1) {
         return 1;
     }
@@ -67,7 +65,6 @@ int main(void)
     }
 
     printf("Enter the number of positions to rotate: ");
-    fflush(stdout);
     if (scanf("%d", &k) != 1) {
         return 1;
     }

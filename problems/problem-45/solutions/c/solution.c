@@ -39,7 +39,6 @@ int main(void)
     int word_count;
 
     printf("Enter a line of text: ");
-    fflush(stdout);
     fgets(line, sizeof(line), stdin);
     line[strcspn(line, "\r\n")] = '\0';
 

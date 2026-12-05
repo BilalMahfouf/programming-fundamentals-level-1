@@ -8,13 +8,11 @@ int main(void)
     int second;
 
     printf("Enter the first number: ");
-    fflush(stdout);
     if (scanf("%d", &first) != 1) {
         return 1;
     }
 
     printf("Enter the second number: ");
-    fflush(stdout);
     if (scanf("%d", &second) != 1) {
         return 1;
     }

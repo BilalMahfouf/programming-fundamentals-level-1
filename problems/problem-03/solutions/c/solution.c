@@ -8,13 +8,10 @@ int main(void)
     int largest;
 
     printf("Enter the first number: ");
-    fflush(stdout);
     scanf("%d", &first);
     printf("Enter the second number: ");
-    fflush(stdout);
     scanf("%d", &second);
     printf("Enter the third number: ");
-    fflush(stdout);
     scanf("%d", &third);
 
     largest = first;

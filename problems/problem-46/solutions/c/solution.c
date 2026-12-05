@@ -25,12 +25,10 @@ int main(void)
     int count;
 
     printf("Enter a line of text: ");
-    fflush(stdout);
     fgets(line, sizeof(line), stdin);
     line[strcspn(line, "\r\n")] = '\0';
 
     printf("Enter a character: ");
-    fflush(stdout);
     fgets(search_line, sizeof(search_line), stdin);
     search_line[strcspn(search_line, "\r\n")] = '\0';
 

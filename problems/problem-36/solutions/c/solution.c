@@ -8,7 +8,6 @@ int read_values(int values[], int count)
 
     for (index = 0; index < count; index++) {
         printf("Enter value %d: ", index + 1);
-        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -44,7 +43,6 @@ int main(void)
     int second_largest = 0;
 
     printf("Enter the count: ");
-    fflush(stdout);
     if (scanf("%d", &count) != 1) {
         return 1;
     }

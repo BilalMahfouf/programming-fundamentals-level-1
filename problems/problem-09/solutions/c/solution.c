@@ -7,7 +7,6 @@ int main(void)
     double bill;
 
     printf("Enter the number of units: ");
-    fflush(stdout);
     scanf("%d", &units);
 
     if (units <= 100) {

@@ -7,10 +7,8 @@ int main(void)
     double final_price;
 
     printf("Enter the price: ");
-    fflush(stdout);
     scanf("%lf", &price);
     printf("Enter the discount percentage: ");
-    fflush(stdout);
     scanf("%lf", &discount);
 
     if (price < 0 || discount < 0 || discount > 100) {

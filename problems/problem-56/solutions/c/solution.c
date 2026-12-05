@@ -8,7 +8,6 @@
 static int read_inline_line(const char *prompt, char *buffer, size_t size)
 {
     printf("%s", prompt);
-    fflush(stdout);
     if (fgets(buffer, size, stdin) == NULL) {
         return 0;
     }

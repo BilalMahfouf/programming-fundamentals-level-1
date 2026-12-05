@@ -7,13 +7,10 @@ int main(void)
     double side_three;
 
     printf("Enter the first side: ");
-    fflush(stdout);
     scanf("%lf", &side_one);
     printf("Enter the second side: ");
-    fflush(stdout);
     scanf("%lf", &side_two);
     printf("Enter the third side: ");
-    fflush(stdout);
     scanf("%lf", &side_three);
 
     if (side_one + side_two > side_three &&

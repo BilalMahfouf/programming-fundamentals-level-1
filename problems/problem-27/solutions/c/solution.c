@@ -9,7 +9,6 @@ int main(void)
     int index;
 
     printf("Enter a binary number: ");
-    fflush(stdout);
     if (fgets(line, sizeof(line), stdin) == NULL) {
         return 1;
     }

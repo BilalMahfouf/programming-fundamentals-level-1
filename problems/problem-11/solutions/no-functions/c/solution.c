@@ -6,7 +6,6 @@ int main(void)
     int number;
 
     printf("Enter the count: ");
-    fflush(stdout);
     if (scanf("%d", &limit) != 1) {
         return 1;
     }

@@ -38,7 +38,6 @@ int main(void)
     int spaces = 0;
 
     printf("Enter a line of text: ");
-    fflush(stdout);
     fgets(line, sizeof(line), stdin);
     line[strcspn(line, "\r\n")] = '\0';
 

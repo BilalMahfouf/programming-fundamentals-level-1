@@ -10,7 +10,6 @@ int main(void)
     int odd_sum = 0;
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%lld", &number) != 1) {
         return 1;
     }

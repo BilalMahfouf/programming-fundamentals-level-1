@@ -9,13 +9,11 @@ int main(void)
     int value;
 
     printf("Enter the start: ");
-    fflush(stdout);
     if (scanf("%d", &start) != 1) {
         return 1;
     }
 
     printf("Enter the end: ");
-    fflush(stdout);
     if (scanf("%d", &end) != 1) {
         return 1;
     }

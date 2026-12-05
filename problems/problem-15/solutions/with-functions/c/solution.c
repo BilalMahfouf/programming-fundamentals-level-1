@@ -17,7 +17,6 @@ int read_positive(const char *message)
     for (;;) {
         if (message != NULL && message[0] != '\0') {
             printf("%s", message);
-            fflush(stdout);
         }
 
         int result = scanf("%d", &value);

@@ -40,12 +40,10 @@ int main(void)
     int index;
 
     printf("Enter a line of text: ");
-    fflush(stdout);
     fgets(line, sizeof(line), stdin);
     line[strcspn(line, "\r\n")] = '\0';
 
     printf("Enter the word to find: ");
-    fflush(stdout);
     fgets(pattern, sizeof(pattern), stdin);
     pattern[strcspn(pattern, "\r\n")] = '\0';
 

@@ -8,7 +8,6 @@ int main(void)
     int negative;
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%lld", &value) != 1) {
         return 1;
     }

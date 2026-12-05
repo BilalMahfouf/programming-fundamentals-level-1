@@ -5,7 +5,6 @@ int main(void)
     int score;
 
     printf("Enter the score: ");
-    fflush(stdout);
     scanf("%d", &score);
 
     if (score < 0 || score > 100) {

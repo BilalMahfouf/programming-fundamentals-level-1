@@ -5,7 +5,6 @@ int main(void)
     int number;
 
     printf("Enter a number: ");
-    fflush(stdout);
     scanf("%d", &number);
 
     if (number > 0) {

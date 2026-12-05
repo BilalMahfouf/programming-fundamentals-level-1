@@ -8,7 +8,6 @@ int main(void)
     char binary[64];
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%llu", &number) != 1) {
         return 1;
     }

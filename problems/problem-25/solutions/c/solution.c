@@ -8,7 +8,6 @@ int main(void)
     long long number;
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%lld", &number) != 1) {
         return 1;
     }

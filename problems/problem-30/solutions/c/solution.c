@@ -18,7 +18,6 @@ int main(void)
         int guess;
 
         printf("Enter your guess: ");
-        fflush(stdout);
         attempts++;
         if (!parse_guess(line, &guess)) {
             printf("Invalid guess\n");

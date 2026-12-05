@@ -6,10 +6,8 @@ int main(void)
     int divisor;
 
     printf("Enter the first number: ");
-    fflush(stdout);
     scanf("%d", &dividend);
     printf("Enter the second number: ");
-    fflush(stdout);
     scanf("%d", &divisor);
 
     if (divisor == 0) {

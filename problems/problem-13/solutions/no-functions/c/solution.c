@@ -6,7 +6,6 @@ int main(void)
     int multiplier;
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%d", &value) != 1) {
         return 1;
     }

@@ -9,13 +9,11 @@ int main(void)
     int digit;
 
     printf("Enter a number: ");
-    fflush(stdout);
     if (scanf("%lld", &number) != 1) {
         return 1;
     }
 
     printf("Enter the digit to count: ");
-    fflush(stdout);
     if (scanf("%d", &digit) != 1) {
         return 1;
     }

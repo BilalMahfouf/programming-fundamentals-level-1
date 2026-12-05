@@ -9,7 +9,6 @@ int read_values(int values[], int count)
 
     for (index = 0; index < count; index++) {
         printf("Enter value %d: ", index + 1);
-        fflush(stdout);
         if (scanf("%d", &values[index]) != 1) {
             return 0;
         }
@@ -57,7 +56,6 @@ int main(void)
     int merged_count;
 
     printf("Enter the count: ");
-    fflush(stdout);
     if (scanf("%d", &first_count) != 1) {
         return 1;
     }
@@ -69,7 +67,6 @@ int main(void)
     }
 
     printf("Enter the second count: ");
-    fflush(stdout);
     if (scanf("%d", &second_count) != 1) {
         return 1;
     }
